@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portafolio académico de evidencias de programación en Java. Ejecuta los programas directamente en el navegador.">
+<meta name="theme-color" content="#0f172a">
+<title>Portafolio de Evidencias | Estructura de Datos</title>
+<link rel="icon" href="jesus.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="#inicio"><span class="brand-dot"></span> Portafolio de Evidencias</a>
+    <button class="menu-btn" id="menu-btn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="nav-links" id="nav-links">
+      <a href="#integrantes">Integrantes</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#acerca">Acerca</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="hero container">
+    <span class="eyebrow">Universidad Tecnológica de Escuinapa · UTESC</span>
+    <h1>Portafolio de Evidencias de Estructura de Datos</h1>
+    <p class="lead">Prácticas y ejercicios de programación en <strong>Java</strong>. Explora, visualiza el código y <strong>ejecuta los programas</strong> directamente desde el navegador.</p>
+    <div class="hero-actions">
+      <a class="btn" href="#proyectos">Explorar y ejecutar proyectos ↓</a>
+      <a class="btn secondary" href="README.txt" download>Guía del portafolio</a>
+    </div>
+  </section>
+
+  <section class="section container" id="integrantes">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Quiénes somos</span>
+        <h2>Integrantes</h2>
+      </div>
+      <p class="muted">Estudiantes y desarrolladores en formación</p>
+    </div>
+    <div class="profiles">
+      <article class="profile">
+        <div class="profile-top">
+          <img src="juvencio.svg" alt="Avatar JA">
+          <div>
+            <h3>Juvencio Aragón</h3>
+            <p>Estudiante · Desarrollo de software</p>
+          </div>
+        </div>
+        <p class="muted">Soy estudiante de Ingeniería en Tecnologías de la Información en la Universidad Tecnológica de Escuinapa (UTESC). Tengo conocimientos en programación con Java, desarrollo web con HTML, CSS, JavaScript y PHP, bases de datos MySQL y desarrollo de aplicaciones con Flutter y Dart. También cuento con experiencia académica en diseño de interfaces con Figma y creación de sistemas de inventario y gestión.</p>
+        <div class="tags">
+          <span class="tag">Java</span>
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">PHP</span>
+          <span class="tag">MySQL</span>
+          <span class="tag">Flutter</span>
+          <span class="tag">Dart</span>
+          <span class="tag">Figma</span>
+        </div>
+      </article>
+      <article class="profile">
+        <div class="profile-top">
+          <img src="jesus.svg" alt="Avatar JO">
+          <div>
+            <h3>Jesús Oleta</h3>
+            <p>Estudiante de Ingeniería en TIC · UTESC</p>
+          </div>
+        </div>
+        <p class="muted">Soy estudiante de Ingeniería en Tecnologías de la Información en la Universidad Tecnológica de Escuinapa (UTESC). Tengo conocimientos en programación con Java, desarrollo web con HTML, CSS, JavaScript y PHP, bases de datos MySQL y desarrollo de aplicaciones con Flutter y Dart. También cuento con experiencia académica en diseño de interfaces con Figma y creación de sistemas de inventario y gestión.</p>
+        <div class="tags">
+          <span class="tag">Java</span>
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">PHP</span>
+          <span class="tag">MySQL</span>
+          <span class="tag">Flutter</span>
+          <span class="tag">Dart</span>
+          <span class="tag">Figma</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section container" id="proyectos">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Prácticas y ejercicios</span>
+        <h2 id="language-heading">Proyectos en Java</h2>
+      </div>
+      <p class="muted">Filtra, busca, visualiza el código y ejecuta los programas.</p>
+    </div>
+
+    <div class="notice">
+      <strong>Ejecución en una segunda ventana:</strong>
+      Pulsa <strong>Ejecutar</strong> en cualquier programa y se abrirá una ventana nueva con el código y una consola donde se ejecuta y puedes escribir los datos que pide. No necesitas instalar ni compilar nada.
+    </div>
+
+    <div class="toolbar">
+      <input id="search" class="search" type="search" placeholder="Buscar proyecto por título o descripción..." aria-label="Buscar proyectos">
+    </div>
+
+    <div class="filters category-filters">
+      <button class="filter active" data-category="all">Todos</button>
+      <button class="filter" data-category="practicas">Prácticas</button>
+      <button class="filter" data-category="estructuras">Estructuras de datos</button>
+      <button class="filter" data-category="parcial2">2.º parcial</button>
+      <button class="filter" data-category="while">Ciclos while</button>
+      <button class="filter" data-category="dowhile">Do while</button>
+      <button class="filter" data-category="arreglos">Arreglos</button>
+      <button class="filter" data-category="chamba">Chamba de la tarde</button>
+    </div>
+
+    <div class="project-grid" id="project-grid" aria-live="polite">
+      <div class="empty">Cargando proyectos…</div>
+    </div>
+  </section>
+
+  <section class="section container" id="acerca">
+    <div class="panel">
+      <span class="eyebrow">Información</span>
+      <h2>Acerca del portafolio</h2>
+      <p class="muted">
+        Este sitio reúne los programas en Java realizados en clase, organizados por apartado: prácticas, estructuras de datos, segundo parcial, ciclos while y do-while, arreglos y la chamba de la tarde.
+        Cada programa se puede <strong>ejecutar en una segunda ventana</strong> con su propia consola interactiva.
+        Para agregar nuevas evidencias, incorpora el archivo fuente en la carpeta correspondiente y actualiza <code>js/proyectos.json</code>.
+      </p>
+      <div class="tags">
+        <span class="tag">HTML5</span>
+        <span class="tag">CSS3</span>
+        <span class="tag">Java</span>
+        <span class="tag">Consola interactiva</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <span>© 2026 · Portafolio académico de evidencias</span>
+    <span>Universidad Tecnológica de Escuinapa</span>
+  </div>
+</footer>
+
+<!-- Modal principal de proyecto (Detalles + Código + Ejecutar) -->
+<div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="modal-box modal-large">
+    <div class="modal-head">
+      <div>
+        <span class="eyebrow" id="modal-category">Lenguaje · Categoría</span>
+        <h3 id="modal-title">Proyecto</h3>
+      </div>
+      <button class="close" id="modal-close" aria-label="Cerrar">×</button>
+    </div>
+
+    <div class="modal-tabs">
+      <button class="tab-btn active" data-tab="detalles">Detalles</button>
+      <button class="tab-btn" data-tab="codigo">Código fuente</button>
+    </div>
+
+    <div class="tab-content active" id="tab-detalles">
+      <p id="modal-description" class="modal-desc"></p>
+      <div class="modal-actions">
+        <a class="btn" id="modal-download" href="#" download>Descargar código fuente</a>
+        <button class="btn secondary" id="btn-go-code">Ver código</button>
+        <a id="modal-run" class="btn primary run-link" href="#" target="_blank" rel="noopener">▶ Ejecutar en otra ventana</a>
+      </div>
+    </div>
+
+    <div class="tab-content" id="tab-codigo">
+      <div class="code-toolbar">
+        <span id="code-filename" class="muted"></span>
+        <button class="small-btn" id="btn-copy-code">Copiar código</button>
+      </div>
+      <pre class="code-view"><code id="modal-code">Cargando código…</code></pre>
+    </div>
+  </div>
+</div>
+
+<script src="datos.js"></script>
+<script src="app.js" defer></script>
+</body>
+</html>
