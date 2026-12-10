@@ -87,8 +87,8 @@ code,pre{font-family:var(--mono)}
   background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
   padding:22px;box-shadow:var(--shadow)
 }
-.profile-top{display:flex;align-items:center;gap:14px;margin-bottom:12px}
-.profile-top img{width:52px;height:52px;border-radius:50%;background:var(--surface-2)}
+.profile-top{display:flex;align-items:center;gap:18px;margin-bottom:14px}
+.profile-top img{width:92px;height:92px;flex:none;border-radius:50%;object-fit:cover;object-position:center 30%;background:var(--surface-2);border:3px solid var(--primary);box-shadow:0 0 0 4px rgba(56,189,248,.15),0 8px 20px rgba(0,0,0,.35)}
 .profile h3{font-size:1.1rem;margin-bottom:2px}
 .profile p{font-size:.9rem}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
