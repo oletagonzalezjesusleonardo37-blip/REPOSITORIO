@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 20</title>
+</head>
+<body>
+
+<script>
+
+let C = parseFloat(prompt("Ingrese el capital:"));
+let r = parseFloat(prompt("Ingrese la tasa de interes:"));
+let t = parseInt(prompt("Ingrese el tiempo:"));
+
+let M = C * (1 + r / 100) ** t;
+let i = M - C;
+
+alert("Monto: $" + M +
+      "\nInteres: $" + i +
+      "\nCapital ingresado: $" + C +
+      "\nTiempo ingresado: " + t);
+
+</script>
+
+</body>
+</html>

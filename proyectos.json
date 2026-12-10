@@ -1,1129 +1,1626 @@
 {
+ "js": [
+  {
+   "title": "Ejercicio 1",
+   "description": "Pide: Ingrese la matrícula · Ingrese la calificación 1 · Ingrese la calificación 2",
+   "category": "basicos",
+   "file": "js-ej-01.html",
+   "language": "JavaScript",
+   "origin": "ejercicios jvs",
+   "id": "js-basicos-1"
+  },
+  {
+   "title": "Ejercicio 2",
+   "description": "Pide: Ingrese un número entero positivo",
+   "category": "basicos",
+   "file": "js-ej-02.html",
+   "language": "JavaScript",
+   "origin": "ejercicios jvs",
+   "id": "js-basicos-2"
+  },
+  {
+   "title": "Ejercicio 3",
+   "description": "Pide: Ingrese la base · Ingrese la altura",
+   "category": "basicos",
+   "file": "js-ej-03.html",
+   "language": "JavaScript",
+   "origin": "ejercicios jvs",
+   "id": "js-basicos-3"
+  },
+  {
+   "title": "Ejercicio 4",
+   "description": "Pide: Nombre del cliente · Dame el nombre del articulo · Dame el costo del articulo",
+   "category": "basicos",
+   "file": "js-ej-04.html",
+   "language": "JavaScript",
+   "origin": "ejercicios jvs",
+   "id": "js-basicos-4"
+  },
+  {
+   "title": "Ejercicio 5",
+   "description": "Pide: Ingrese la base · Ingrese la altura",
+   "category": "basicos",
+   "file": "js-ej-05.html",
+   "language": "JavaScript",
+   "origin": "ejercicios jvs",
+   "id": "js-basicos-5"
+  },
+  {
+   "title": "Ejercicio 6",
+   "description": "Pide: Ingrese el nombre del dinosaurio · Ingrese el peso en kilogramos · Ingrese la longitud en metros",
+   "category": "basicos",
+   "file": "js-ej-06.html",
+   "language": "JavaScript",
+   "origin": "ejercicios jvs",
+   "id": "js-basicos-6"
+  },
+  {
+   "title": "Ejercicio 7",
+   "description": "Pide: Ingrese los galones surtidos · Ingrese el precio por litro",
+   "category": "basicos",
+   "file": "js-ej-07.html",
+   "language": "JavaScript",
+   "origin": "ejercicios jvs",
+   "id": "js-basicos-7"
+  },
+  {
+   "title": "Ejercicio 8",
+   "description": "Pide: Ingrese el radio · Ingrese la altura",
+   "category": "basicos",
+   "file": "js-ej-08.html",
+   "language": "JavaScript",
+   "origin": "ejercicios jvs",
+   "id": "js-basicos-8"
+  },
+  {
+   "title": "Ejercicio 9",
+   "description": "Pide: Ingrese el numero de dias",
+   "category": "basicos",
+   "file": "js-ej-09.html",
+   "language": "JavaScript",
+   "origin": "ejercicios jvs",
+   "id": "js-basicos-9"
+  },
+  {
+   "title": "Ejercicio 10",
+   "description": "Pide: Ingrese el lado 1 · Ingrese el lado 2 · Ingrese el lado 3",
+   "category": "basicos",
+   "file": "js-ej-10.html",
+   "language": "JavaScript",
+   "origin": "ejercicios jvs",
+   "id": "js-basicos-10"
+  },
+  {
+   "title": "Ejercicio 11",
+   "description": "Pide: Ingrese X1 · Ingrese Y1 · Ingrese X2",
+   "category": "basicos",
+   "file": "js-ej-11.html",
+   "language": "JavaScript",
+   "origin": "ejercicios jvs",
+   "id": "js-basicos-11"
+  },
+  {
+   "title": "Ejercicio 12",
+   "description": "Pide: Ingrese la cantidad del cheque",
+   "category": "basicos",
+   "file": "js-ej-12.html",
+   "language": "JavaScript",
+   "origin": "ejercicios jvs",
+   "id": "js-basicos-12"
+  },
+  {
+   "title": "Ejercicio 13",
+   "description": "Pide: Ingrese el valor de A · Ingrese el valor de B",
+   "category": "basicos",
+   "file": "js-ej-13.html",
+   "language": "JavaScript",
+   "origin": "ejercicios jvs",
+   "id": "js-basicos-13"
+  },
+  {
+   "title": "Ejercicio 14",
+   "description": "Pide: Ingrese la cantidad en dolares",
+   "category": "basicos",
+   "file": "js-ej-14.html",
+   "language": "JavaScript",
+   "origin": "ejercicios jvs",
+   "id": "js-basicos-14"
+  },
+  {
+   "title": "Ejercicio 15",
+   "description": "Pide: Ingrese la extension en acres",
+   "category": "basicos",
+   "file": "js-ej-15.html",
+   "language": "JavaScript",
+   "origin": "ejercicios jvs",
+   "id": "js-basicos-15"
+  },
+  {
+   "title": "Ejercicio 16",
+   "description": "Pide: Ingrese el valor de venta",
+   "category": "basicos",
+   "file": "js-ej-16.html",
+   "language": "JavaScript",
+   "origin": "ejercicios jvs",
+   "id": "js-basicos-16"
+  },
+  {
+   "title": "Ejercicio 17",
+   "description": "Pide: Ingrese el valor de a · Ingrese el valor de n",
+   "category": "basicos",
+   "file": "js-ej-17.html",
+   "language": "JavaScript",
+   "origin": "ejercicios jvs",
+   "id": "js-basicos-17"
+  },
+  {
+   "title": "Ejercicio 18",
+   "description": "Pide: Ingrese el numero · Ingrese el indice de la raiz",
+   "category": "basicos",
+   "file": "js-ej-18.html",
+   "language": "JavaScript",
+   "origin": "ejercicios jvs",
+   "id": "js-basicos-18"
+  },
+  {
+   "title": "Ejercicio 19",
+   "description": "Pide: Ingrese N",
+   "category": "basicos",
+   "file": "js-ej-19.html",
+   "language": "JavaScript",
+   "origin": "ejercicios jvs",
+   "id": "js-basicos-19"
+  },
+  {
+   "title": "Ejercicio 20",
+   "description": "Pide: Ingrese el capital · Ingrese la tasa de interes · Ingrese el tiempo",
+   "category": "basicos",
+   "file": "js-ej-20.html",
+   "language": "JavaScript",
+   "origin": "ejercicios jvs",
+   "id": "js-basicos-20"
+  },
+  {
+   "title": "Ejercicio 21",
+   "description": "Pide: Ingrese la cantidad de segundos",
+   "category": "basicos",
+   "file": "js-ej-21.html",
+   "language": "JavaScript",
+   "origin": "ejercicios jvs",
+   "id": "js-basicos-21"
+  },
+  {
+   "title": "Ejercicio 22",
+   "description": "Pide: Ingrese la cantidad de milimetros",
+   "category": "basicos",
+   "file": "js-ej-22.html",
+   "language": "JavaScript",
+   "origin": "ejercicios jvs",
+   "id": "js-basicos-22"
+  },
+  {
+   "title": "Ejercicio 23",
+   "description": "Pide: Ingrese el valor de a · Ingrese el valor de b",
+   "category": "basicos",
+   "file": "js-ej-23.html",
+   "language": "JavaScript",
+   "origin": "ejercicios jvs",
+   "id": "js-basicos-23"
+  },
+  {
+   "title": "Ejercicio 24",
+   "description": "Pide: Ingrese el numero 1 · Ingrese el numero 2 · Ingrese el numero 3",
+   "category": "basicos",
+   "file": "js-ej-24.html",
+   "language": "JavaScript",
+   "origin": "ejercicios jvs",
+   "id": "js-basicos-24"
+  },
+  {
+   "title": "Ejercicio 25",
+   "description": "Pide: Ingrese los grados sexagesimales",
+   "category": "basicos",
+   "file": "js-ej-25.html",
+   "language": "JavaScript",
+   "origin": "ejercicios jvs",
+   "id": "js-basicos-25"
+  },
+  {
+   "title": "Ejercicio 26",
+   "description": "Se ejecuta sin pedir datos y muestra el resultado en una alerta.",
+   "category": "basicos",
+   "file": "js-ej-26.html",
+   "language": "JavaScript",
+   "origin": "ejercicios jvs",
+   "id": "js-basicos-26"
+  },
+  {
+   "title": "Ejercicio 27",
+   "description": "Pide: Ingrese los metros",
+   "category": "basicos",
+   "file": "js-ej-27.html",
+   "language": "JavaScript",
+   "origin": "ejercicios jvs",
+   "id": "js-basicos-27"
+  },
+  {
+   "title": "Ejercicio 28",
+   "description": "Pide: Ingrese el año actual · Ingrese el año de nacimiento",
+   "category": "basicos",
+   "file": "js-ej-28.html",
+   "language": "JavaScript",
+   "origin": "ejercicios jvs",
+   "id": "js-basicos-28"
+  },
+  {
+   "title": "Ejercicio 29",
+   "description": "Pide: Ingrese los gramos",
+   "category": "basicos",
+   "file": "js-ej-29.html",
+   "language": "JavaScript",
+   "origin": "ejercicios jvs",
+   "id": "js-basicos-29"
+  },
+  {
+   "title": "Ejercicio 30",
+   "description": "Pide: Ingrese los micrometros",
+   "category": "basicos",
+   "file": "js-ej-30.html",
+   "language": "JavaScript",
+   "origin": "ejercicios jvs",
+   "id": "js-basicos-30"
+  },
+  {
+   "title": "Ejercicio 31",
+   "description": "Pide: Ingrese los galones",
+   "category": "basicos",
+   "file": "js-ej-31.html",
+   "language": "JavaScript",
+   "origin": "ejercicios jvs",
+   "id": "js-basicos-31"
+  },
+  {
+   "title": "Ejercicio 32",
+   "description": "Pide: Ingrese los metros",
+   "category": "basicos",
+   "file": "js-ej-32.html",
+   "language": "JavaScript",
+   "origin": "ejercicios jvs",
+   "id": "js-basicos-32"
+  },
+  {
+   "title": "Ejercicio 33",
+   "description": "Pide: Ingrese los pies",
+   "category": "basicos",
+   "file": "js-ej-33.html",
+   "language": "JavaScript",
+   "origin": "ejercicios jvs",
+   "id": "js-basicos-33"
+  },
+  {
+   "title": "Ejercicio 34",
+   "description": "Pide: Ingrese la cantidad en dolares",
+   "category": "basicos",
+   "file": "js-ej-34.html",
+   "language": "JavaScript",
+   "origin": "ejercicios jvs",
+   "id": "js-basicos-34"
+  },
+  {
+   "title": "Ejercicio 35",
+   "description": "Pide: Ingrese la temperatura en Celsius",
+   "category": "basicos",
+   "file": "js-ej-35.html",
+   "language": "JavaScript",
+   "origin": "ejercicios jvs",
+   "id": "js-basicos-35"
+  },
+  {
+   "title": "Suma de pares",
+   "description": "Pide: Ingresa el valor de n",
+   "category": "for",
+   "file": "js-for-01.html",
+   "language": "JavaScript",
+   "origin": "ejercicios 2do parcial/ejercicios profe jorge Javascript",
+   "id": "js-for-1"
+  },
+  {
+   "title": "Suma de impares",
+   "description": "Pide: Ingresa el valor de n",
+   "category": "for",
+   "file": "js-for-02.html",
+   "language": "JavaScript",
+   "origin": "ejercicios 2do parcial/ejercicios profe jorge Javascript",
+   "id": "js-for-2"
+  },
+  {
+   "title": "Promedio de positivos",
+   "description": "Pide: Cuantos numeros ingresaras? · Ingresa el numero",
+   "category": "for",
+   "file": "js-for-03.html",
+   "language": "JavaScript",
+   "origin": "ejercicios 2do parcial/ejercicios profe jorge Javascript",
+   "id": "js-for-3"
+  },
+  {
+   "title": "Tabla de multiplicar",
+   "description": "Pide: Ingresa un numero",
+   "category": "for",
+   "file": "js-for-04.html",
+   "language": "JavaScript",
+   "origin": "ejercicios 2do parcial/ejercicios profe jorge Javascript",
+   "id": "js-for-4"
+  },
+  {
+   "title": "Colores de focos",
+   "description": "Pide: Cuantos focos hay en el lote? · Ingresa el color del foco",
+   "category": "for",
+   "file": "js-for-05.html",
+   "language": "JavaScript",
+   "origin": "ejercicios 2do parcial/ejercicios profe jorge Javascript",
+   "id": "js-for-5"
+  },
+  {
+   "title": "Promedio de calificaciones",
+   "description": "Pide: Cuantas calificaciones ingresaras? · Ingresa la calificacion",
+   "category": "for",
+   "file": "js-for-06.html",
+   "language": "JavaScript",
+   "origin": "ejercicios 2do parcial/ejercicios profe jorge Javascript",
+   "id": "js-for-6"
+  },
+  {
+   "title": "Descuento de articulos",
+   "description": "Pide: Cuantos articulos compraras? · Precio del articulo",
+   "category": "for",
+   "file": "js-for-07.html",
+   "language": "JavaScript",
+   "origin": "ejercicios 2do parcial/ejercicios profe jorge Javascript",
+   "id": "js-for-7"
+  },
+  {
+   "title": "Estatura promedio",
+   "description": "Pide: Cuantas personas hay en el grupo? · Ingresa la estatura de la persona",
+   "category": "for",
+   "file": "js-for-08.html",
+   "language": "JavaScript",
+   "origin": "ejercicios 2do parcial/ejercicios profe jorge Javascript",
+   "id": "js-for-8"
+  },
+  {
+   "title": "Descuento de productos",
+   "description": "Pide: Cuantos productos compraras? · Precio del producto",
+   "category": "for",
+   "file": "js-for-09.html",
+   "language": "JavaScript",
+   "origin": "ejercicios 2do parcial/ejercicios profe jorge Javascript",
+   "id": "js-for-9"
+  },
+  {
+   "title": "Total de compra",
+   "description": "Pide: Cuantos productos compraste? · Nombre del producto · Precio del producto",
+   "category": "for",
+   "file": "js-for-10.html",
+   "language": "JavaScript",
+   "origin": "ejercicios 2do parcial/ejercicios profe jorge Javascript",
+   "id": "js-for-10"
+  },
+  {
+   "title": "Ejercicio 2",
+   "description": "Pide: Ingresa un número",
+   "category": "for",
+   "file": "js-while-02.html",
+   "language": "JavaScript",
+   "origin": "programaswhile JVS",
+   "id": "js-for-11"
+  },
+  {
+   "title": "Ejercicio 8",
+   "description": "Se ejecuta sin pedir datos y muestra el resultado en una alerta.",
+   "category": "for",
+   "file": "js-while-08.html",
+   "language": "JavaScript",
+   "origin": "programaswhile JVS",
+   "id": "js-for-12"
+  },
+  {
+   "title": "Ejercicio 1",
+   "description": "Pide: Ingresa un número (0 para terminar) · Ingresa otro número (0 para terminar)",
+   "category": "while",
+   "file": "js-while-01.html",
+   "language": "JavaScript",
+   "origin": "programaswhile JVS",
+   "id": "js-while-1"
+  },
+  {
+   "title": "Ejercicio 3",
+   "description": "Se ejecuta sin pedir datos y muestra el resultado en una alerta.",
+   "category": "while",
+   "file": "js-while-03.html",
+   "language": "JavaScript",
+   "origin": "programaswhile JVS",
+   "id": "js-while-2"
+  },
+  {
+   "title": "Ejercicio 4",
+   "description": "Pide: Ingresa la contraseña",
+   "category": "while",
+   "file": "js-while-04.html",
+   "language": "JavaScript",
+   "origin": "programaswhile JVS",
+   "id": "js-while-3"
+  },
+  {
+   "title": "Ejercicio 5",
+   "description": "Se ejecuta sin pedir datos y muestra el resultado en una alerta.",
+   "category": "while",
+   "file": "js-while-05.html",
+   "language": "JavaScript",
+   "origin": "programaswhile JVS",
+   "id": "js-while-4"
+  },
+  {
+   "title": "Ejercicio 6",
+   "description": "Pide: Ingresa un número",
+   "category": "while",
+   "file": "js-while-06.html",
+   "language": "JavaScript",
+   "origin": "programaswhile JVS",
+   "id": "js-while-5"
+  },
+  {
+   "title": "Ejercicio 7",
+   "description": "Pide: Adivina el número secreto",
+   "category": "while",
+   "file": "js-while-07.html",
+   "language": "JavaScript",
+   "origin": "programaswhile JVS",
+   "id": "js-while-6"
+  },
+  {
+   "title": "Ejercicio 9",
+   "description": "Pide: Ingresa una distancia en km · Ingresa otra distancia (negativa para salir)",
+   "category": "while",
+   "file": "js-while-09.html",
+   "language": "JavaScript",
+   "origin": "programaswhile JVS",
+   "id": "js-while-7"
+  },
+  {
+   "title": "Ejercicio 10",
+   "description": "Pide: CAJERO AUTOMÁTICO · Cantidad a depositar · Cantidad a retirar",
+   "category": "while",
+   "file": "js-while-10.html",
+   "language": "JavaScript",
+   "origin": "programaswhile JVS",
+   "id": "js-while-8"
+  }
+ ],
  "java": [
   {
-   "id": "practicas-1",
    "title": "Promedio de calificaciones y potencias",
    "description": "Lee matrícula, edad y 5 calificaciones. Calcula promedio, potencia y raíces de la edad.",
-   "category": "practicas",
+   "category": "basicos",
    "file": "evidencias/java/programas/Programa1.java",
    "language": "Java",
-   "origin": "programas"
+   "origin": "programas",
+   "id": "java-basicos-1"
   },
   {
-   "id": "practicas-2",
    "title": "Cuadrado y cubo de un número",
    "description": "Solicita un número entero positivo y muestra su cuadrado y cubo.",
-   "category": "practicas",
+   "category": "basicos",
    "file": "evidencias/java/programas/programa2.java",
    "language": "Java",
-   "origin": "programas"
+   "origin": "programas",
+   "id": "java-basicos-2"
   },
   {
-   "id": "practicas-3",
    "title": "Programa 3",
    "description": "Pide: Ingrese la base del rectángulo · Ingrese la altura del rectángulo",
-   "category": "practicas",
+   "category": "basicos",
    "file": "evidencias/java/programas/programa3.java",
    "language": "Java",
-   "origin": "programas"
+   "origin": "programas",
+   "id": "java-basicos-3"
   },
   {
-   "id": "practicas-4",
    "title": "Programa 4",
    "description": "Pide: Ingrese el costo · Ingrese el nombre del articulo",
-   "category": "practicas",
+   "category": "basicos",
    "file": "evidencias/java/programas/programa4.java",
    "language": "Java",
-   "origin": "programas"
+   "origin": "programas",
+   "id": "java-basicos-4"
   },
   {
-   "id": "practicas-5",
    "title": "Área de un triángulo",
    "description": "Calcula el área de un triángulo a partir de base y altura.",
-   "category": "practicas",
+   "category": "basicos",
    "file": "evidencias/java/programas/programa5.java",
    "language": "Java",
-   "origin": "programas"
+   "origin": "programas",
+   "id": "java-basicos-5"
   },
   {
-   "id": "practicas-6",
    "title": "Programa 6",
    "description": "Pide: Ingrese el nombre del dinosaurio · Ingrese el peso en libras",
-   "category": "practicas",
+   "category": "basicos",
    "file": "evidencias/java/programas/programa6.java",
    "language": "Java",
-   "origin": "programas"
+   "origin": "programas",
+   "id": "java-basicos-6"
   },
   {
-   "id": "practicas-7",
    "title": "Programa 7",
    "description": "Pide: Ingrese la cantidad de galones surtidos · Ingrese el precio por litro de gasolina",
-   "category": "practicas",
+   "category": "basicos",
    "file": "evidencias/java/programas/programa7.java",
    "language": "Java",
-   "origin": "programas"
+   "origin": "programas",
+   "id": "java-basicos-7"
   },
   {
-   "id": "practicas-8",
    "title": "Programa 8",
    "description": "Pide: Ingresa el radio del cilindro · Ingresa la altura del cilindro",
-   "category": "practicas",
+   "category": "basicos",
    "file": "evidencias/java/programas/programa8.java",
    "language": "Java",
-   "origin": "programas"
+   "origin": "programas",
+   "id": "java-basicos-8"
   },
   {
-   "id": "practicas-9",
    "title": "Programa 9",
    "description": "Pide: Ingrese el número de días · --- Resultados ---",
-   "category": "practicas",
+   "category": "basicos",
    "file": "evidencias/java/programas/programa9.java",
    "language": "Java",
-   "origin": "programas"
+   "origin": "programas",
+   "id": "java-basicos-9"
   },
   {
-   "id": "practicas-10",
    "title": "Semiperímetro de un triángulo",
    "description": "Lee los tres lados de un triángulo y calcula el semiperímetro.",
-   "category": "practicas",
+   "category": "basicos",
    "file": "evidencias/java/programas/programa10.java",
    "language": "Java",
-   "origin": "programas"
+   "origin": "programas",
+   "id": "java-basicos-10"
   },
   {
-   "id": "practicas-11",
    "title": "Programa 11",
    "description": "Pide: Ingrese x1 · Ingrese y1",
-   "category": "practicas",
+   "category": "basicos",
    "file": "evidencias/java/programas/programa11.java",
    "language": "Java",
-   "origin": "programas"
+   "origin": "programas",
+   "id": "java-basicos-11"
   },
   {
-   "id": "practicas-12",
    "title": "Programa 12",
    "description": "Pide: Ingrese el valor entero del cheque · --- Resultados ---",
-   "category": "practicas",
+   "category": "basicos",
    "file": "evidencias/java/programas/programa12.java",
    "language": "Java",
-   "origin": "programas"
+   "origin": "programas",
+   "id": "java-basicos-12"
   },
   {
-   "id": "practicas-13",
    "title": "Programa 13",
    "description": "Pide: Ingrese el valor entero de A · Ingrese el valor entero de B",
-   "category": "practicas",
+   "category": "basicos",
    "file": "evidencias/java/programas/programa13.java",
    "language": "Java",
-   "origin": "programas"
+   "origin": "programas",
+   "id": "java-basicos-13"
   },
   {
-   "id": "practicas-14",
    "title": "Programa 14",
    "description": "Pide: Ingrese la cantidad en dólares · Ingrese el tipo de cambio actual",
-   "category": "practicas",
+   "category": "basicos",
    "file": "evidencias/java/programas/programa14.java",
    "language": "Java",
-   "origin": "programas"
+   "origin": "programas",
+   "id": "java-basicos-14"
   },
   {
-   "id": "practicas-15",
    "title": "Conversión de acres a hectáreas",
    "description": "Convierte la extensión de una estancia de acres a metros cuadrados y hectáreas.",
-   "category": "practicas",
+   "category": "basicos",
    "file": "evidencias/java/programas/programa15.java",
    "language": "Java",
-   "origin": "programas"
+   "origin": "programas",
+   "id": "java-basicos-15"
   },
   {
-   "id": "practicas-16",
    "title": "Programa 16",
    "description": "Pide: Ingrese el valor de venta del producto · --- Resultados ---",
-   "category": "practicas",
+   "category": "basicos",
    "file": "evidencias/java/programas/programa16.java",
    "language": "Java",
-   "origin": "programas"
+   "origin": "programas",
+   "id": "java-basicos-16"
   },
   {
-   "id": "practicas-17",
    "title": "Programa 17",
    "description": "Pide: Ingrese la base (a) · Ingrese el exponente entero positivo (n)",
-   "category": "practicas",
+   "category": "basicos",
    "file": "evidencias/java/programas/programa17.java",
    "language": "Java",
-   "origin": "programas"
+   "origin": "programas",
+   "id": "java-basicos-17"
   },
   {
-   "id": "practicas-18",
    "title": "Programa 18",
    "description": "Pide: Ingrese el valor de A (radicando) · Ingrese el valor de n (índice de la raíz)",
-   "category": "practicas",
+   "category": "basicos",
    "file": "evidencias/java/programas/programa18.java",
    "language": "Java",
-   "origin": "programas"
+   "origin": "programas",
+   "id": "java-basicos-18"
   },
   {
-   "id": "practicas-19",
    "title": "Programa 19",
    "description": "Pide: Ingrese el valor de N · --- Resultado ---",
-   "category": "practicas",
+   "category": "basicos",
    "file": "evidencias/java/programas/programa19.java",
    "language": "Java",
-   "origin": "programas"
+   "origin": "programas",
+   "id": "java-basicos-19"
   },
   {
-   "id": "practicas-20",
    "title": "Interés compuesto",
    "description": "Calcula el monto total con capital, tasa de interés y periodos.",
-   "category": "practicas",
+   "category": "basicos",
    "file": "evidencias/java/programas/programa20.java",
    "language": "Java",
-   "origin": "programas"
+   "origin": "programas",
+   "id": "java-basicos-20"
   },
   {
-   "id": "practicas-21",
    "title": "Programa 21",
    "description": "Pide: Ingrese la cantidad total de segundos · --- Resultados ---",
-   "category": "practicas",
+   "category": "basicos",
    "file": "evidencias/java/programas/programa21.java",
    "language": "Java",
-   "origin": "programas"
+   "origin": "programas",
+   "id": "java-basicos-21"
   },
   {
-   "id": "practicas-22",
    "title": "Programa 22",
    "description": "Pide: Ingrese la cantidad en milímetros · --- Resultados ---",
-   "category": "practicas",
+   "category": "basicos",
    "file": "evidencias/java/programas/programa22.java",
    "language": "Java",
-   "origin": "programas"
+   "origin": "programas",
+   "id": "java-basicos-22"
   },
   {
-   "id": "practicas-23",
    "title": "Programa 23",
    "description": "Pide: Ingrese el valor de a · Ingrese el valor de b",
-   "category": "practicas",
+   "category": "basicos",
    "file": "evidencias/java/programas/programas23.java",
    "language": "Java",
-   "origin": "programas"
+   "origin": "programas",
+   "id": "java-basicos-23"
   },
   {
-   "id": "practicas-24",
    "title": "Programa 24",
    "description": "Pide: Ingrese el primer número · Ingrese el segundo número",
-   "category": "practicas",
+   "category": "basicos",
    "file": "evidencias/java/programas/programa24.java",
    "language": "Java",
-   "origin": "programas"
+   "origin": "programas",
+   "id": "java-basicos-24"
   },
   {
-   "id": "practicas-25",
    "title": "Programa 25",
    "description": "Pide: Ingrese los grados sexagesimales · --- Resultado ---",
-   "category": "practicas",
+   "category": "basicos",
    "file": "evidencias/java/programas/programa25.java",
    "language": "Java",
-   "origin": "programas"
+   "origin": "programas",
+   "id": "java-basicos-25"
   },
   {
-   "id": "practicas-26",
    "title": "Programa 26",
    "description": "Pide: --- Resultados --- · Total de pañales fabricados en la semana",
-   "category": "practicas",
+   "category": "basicos",
    "file": "evidencias/java/programas/programa26.java",
    "language": "Java",
-   "origin": "programas"
+   "origin": "programas",
+   "id": "java-basicos-26"
   },
   {
-   "id": "practicas-27",
    "title": "Programa 27",
    "description": "Pide: Ingrese la cantidad en metros · --- Resultado ---",
-   "category": "practicas",
+   "category": "basicos",
    "file": "evidencias/java/programas/programa27.java",
    "language": "Java",
-   "origin": "programas"
+   "origin": "programas",
+   "id": "java-basicos-27"
   },
   {
-   "id": "practicas-28",
    "title": "Programa 28",
    "description": "Pide: Ingrese el año actual · Ingrese el año de nacimiento",
-   "category": "practicas",
+   "category": "basicos",
    "file": "evidencias/java/programas/programa28.java",
    "language": "Java",
-   "origin": "programas"
+   "origin": "programas",
+   "id": "java-basicos-28"
   },
   {
-   "id": "practicas-29",
    "title": "Programa 29",
    "description": "Pide: Ingrese la cantidad en gramos · --- Resultado ---",
-   "category": "practicas",
+   "category": "basicos",
    "file": "evidencias/java/programas/programa29.java",
    "language": "Java",
-   "origin": "programas"
+   "origin": "programas",
+   "id": "java-basicos-29"
   },
   {
-   "id": "practicas-30",
    "title": "Programa 30",
    "description": "Pide: Ingrese la cantidad en micrómetros · --- Resultado ---",
-   "category": "practicas",
+   "category": "basicos",
    "file": "evidencias/java/programas/programa30.java",
    "language": "Java",
-   "origin": "programas"
+   "origin": "programas",
+   "id": "java-basicos-30"
   },
   {
-   "id": "practicas-31",
    "title": "Programa 31",
    "description": "Pide: Ingrese la cantidad en galones · --- Resultado ---",
-   "category": "practicas",
+   "category": "basicos",
    "file": "evidencias/java/programas/programa31.java",
    "language": "Java",
-   "origin": "programas"
+   "origin": "programas",
+   "id": "java-basicos-31"
   },
   {
-   "id": "practicas-32",
    "title": "Programa 32",
    "description": "Pide: Ingrese la cantidad en metros · --- Resultados ---",
-   "category": "practicas",
+   "category": "basicos",
    "file": "evidencias/java/programas/programa32.java",
    "language": "Java",
-   "origin": "programas"
+   "origin": "programas",
+   "id": "java-basicos-32"
   },
   {
-   "id": "practicas-33",
    "title": "Programa 33",
    "description": "Pide: Ingrese la cantidad en pies · --- Resultados ---",
-   "category": "practicas",
+   "category": "basicos",
    "file": "evidencias/java/programas/programa33.java",
    "language": "Java",
-   "origin": "programas"
+   "origin": "programas",
+   "id": "java-basicos-33"
   },
   {
-   "id": "practicas-34",
    "title": "Programa 34",
    "description": "Pide: Ingrese la cantidad en dolares · --- Resultados ---",
-   "category": "practicas",
+   "category": "basicos",
    "file": "evidencias/java/programas/programa34.java",
    "language": "Java",
-   "origin": "programas"
+   "origin": "programas",
+   "id": "java-basicos-34"
   },
   {
-   "id": "practicas-35",
    "title": "Programa 35",
    "description": "Pide: Ingrese la cantidad de grados celcius · --- Resultados ---",
-   "category": "practicas",
+   "category": "basicos",
    "file": "evidencias/java/programas/programa35.java",
    "language": "Java",
-   "origin": "programas"
+   "origin": "programas",
+   "id": "java-basicos-35"
   },
   {
-   "id": "practicas-36",
-   "title": "Programanuevo",
-   "description": "Pide: Ingrese su edad · edad no permitida",
-   "category": "practicas",
-   "file": "evidencias/java/programas/programanuevo.java",
-   "language": "Java",
-   "origin": "programas"
-  },
-  {
-   "id": "estructuras-1",
-   "title": "Venta de lápices",
-   "description": "Calcula el total a pagar según la cantidad de lápices comprados.",
-   "category": "estructuras",
-   "file": "evidencias/java/estructurasdedatos/programa1.java",
-   "language": "Java",
-   "origin": "estructurasdedatos"
-  },
-  {
-   "id": "estructuras-2",
-   "title": "Programa 2",
-   "description": "Pide: Precio del traje · precio otiginal del traje: $",
-   "category": "estructuras",
-   "file": "evidencias/java/estructurasdedatos/programa2.java",
-   "language": "Java",
-   "origin": "estructurasdedatos"
-  },
-  {
-   "id": "estructuras-3",
-   "title": "Programa 3",
-   "description": "Pide: Ingrese el número de personas para el banquete · El costo por platillo es: $",
-   "category": "estructuras",
-   "file": "evidencias/java/estructurasdedatos/programa3.java",
-   "language": "Java",
-   "origin": "estructurasdedatos"
-  },
-  {
-   "id": "estructuras-4",
-   "title": "Programa 4",
-   "description": "Pide: Ingrese el numero de alumnos · Pago a la compania: $",
-   "category": "estructuras",
-   "file": "evidencias/java/estructurasdedatos/programa4.java",
-   "language": "Java",
-   "origin": "estructurasdedatos"
-  },
-  {
-   "id": "estructuras-5",
    "title": "Tarifa telefónica CHISMEFON",
    "description": "Calcula el costo de una llamada según minutos, día y turno.",
-   "category": "estructuras",
+   "category": "basicos",
    "file": "evidencias/java/estructurasdedatos/programa5.java",
    "language": "Java",
-   "origin": "estructurasdedatos"
+   "origin": "estructurasdedatos",
+   "id": "java-basicos-36"
   },
   {
-   "id": "estructuras-6",
-   "title": "Programa 6",
-   "description": "Pide: Ingrese el tipo de hamburguesa (sencilla, doble o triple) · Ingrese el numero de hamburguesas",
-   "category": "estructuras",
-   "file": "evidencias/java/estructurasdedatos/programa6.java",
-   "language": "Java",
-   "origin": "estructurasdedatos"
-  },
-  {
-   "id": "estructuras-7",
-   "title": "Programa 7",
-   "description": "Pide: Ingresa una calve del 1 al 6 · Ingresa el costo de la materia prima",
-   "category": "estructuras",
-   "file": "evidencias/java/estructurasdedatos/programa7.java",
-   "language": "Java",
-   "origin": "estructurasdedatos"
-  },
-  {
-   "id": "estructuras-8",
-   "title": "Programa 8",
-   "description": "Pide: ingresa la cantidad de horas usadas en enteros en el estacionamiento · cantidad no valida",
-   "category": "estructuras",
-   "file": "evidencias/java/estructurasdedatos/programa8.java",
-   "language": "Java",
-   "origin": "estructurasdedatos"
-  },
-  {
-   "id": "estructuras-9",
-   "title": "Programa 9",
-   "description": "Pide: ¿Qué costo tiene el artículo? · Precio original",
-   "category": "estructuras",
-   "file": "evidencias/java/estructurasdedatos/programa9.java",
-   "language": "Java",
-   "origin": "estructurasdedatos"
-  },
-  {
-   "id": "estructuras-10",
-   "title": "Validación de edad y promedio",
-   "description": "Valida edad y promedio de calificación e imprime mensajes de error si no son válidos.",
-   "category": "estructuras",
-   "file": "evidencias/java/estructurasdedatos/programa10.java",
-   "language": "Java",
-   "origin": "estructurasdedatos"
-  },
-  {
-   "id": "estructuras-11",
-   "title": "Programa 11",
-   "description": "Pide: Ingrese su antiguedad en la empresa en anios · Ingrese su sueldo",
-   "category": "estructuras",
-   "file": "evidencias/java/estructurasdedatos/programa11.java",
-   "language": "Java",
-   "origin": "estructurasdedatos"
-  },
-  {
-   "id": "estructuras-12",
-   "title": "Programa 12",
-   "description": "Pide: ingrese poliza A O B · bebe alcohol?",
-   "category": "estructuras",
-   "file": "evidencias/java/estructurasdedatos/programa12.java",
-   "language": "Java",
-   "origin": "estructurasdedatos"
-  },
-  {
-   "id": "estructuras-13",
-   "title": "Programa 13",
-   "description": "Pide: Cuanto dinero tienes? · Cuanto cobra La Tortuga por kilometro?",
-   "category": "estructuras",
-   "file": "evidencias/java/estructurasdedatos/programa13.java",
-   "language": "Java",
-   "origin": "estructurasdedatos"
-  },
-  {
-   "id": "estructuras-14",
-   "title": "Programa 14",
-   "description": "Pide: Ingrese los años de antigüedad del empleado · El bono es de: $",
-   "category": "estructuras",
-   "file": "evidencias/java/estructurasdedatos/programa14.java",
-   "language": "Java",
-   "origin": "estructurasdedatos"
-  },
-  {
-   "id": "estructuras-15",
-   "title": "Programa 15",
-   "description": "Pide: Ingrese las horas trabajadas · tiempo de trabajo excedido",
-   "category": "estructuras",
-   "file": "evidencias/java/estructurasdedatos/programa15.java",
-   "language": "Java",
-   "origin": "estructurasdedatos"
-  },
-  {
-   "id": "estructuras-16",
-   "title": "Programa 16",
-   "description": "Pide: Ingrese el numero de alumnos · El costo del pasaje por alumno es: $",
-   "category": "estructuras",
-   "file": "evidencias/java/estructurasdedatos/programa16.java",
-   "language": "Java",
-   "origin": "estructurasdedatos"
-  },
-  {
-   "id": "estructuras-17",
-   "title": "Programa 17",
-   "description": "Pide: Ingrese la calificación (0-10) · la calificaicon es: A",
-   "category": "estructuras",
-   "file": "evidencias/java/estructurasdedatos/programa17.java",
-   "language": "Java",
-   "origin": "estructurasdedatos"
-  },
-  {
-   "id": "estructuras-18",
-   "title": "Programa 18",
-   "description": "Pide: Ingrese su sueldo · Su sueldo con aumento es",
-   "category": "estructuras",
-   "file": "evidencias/java/estructurasdedatos/programa18.java",
-   "language": "Java",
-   "origin": "estructurasdedatos"
-  },
-  {
-   "id": "estructuras-19",
    "title": "Programa 19",
    "description": "Pide: Ingrese la calificacion de el examen · Alumno aprobado",
-   "category": "estructuras",
+   "category": "basicos",
    "file": "evidencias/java/estructurasdedatos/programa19.java",
    "language": "Java",
-   "origin": "estructurasdedatos"
+   "origin": "estructurasdedatos",
+   "id": "java-basicos-37"
   },
   {
-   "id": "estructuras-20",
-   "title": "Programa 20",
-   "description": "Pide: Ingrese un numero entero positivo mayor a cero · El numero es par",
-   "category": "estructuras",
-   "file": "evidencias/java/estructurasdedatos/programa20.java",
-   "language": "Java",
-   "origin": "estructurasdedatos"
-  },
-  {
-   "id": "estructuras-21",
-   "title": "Programa 21",
-   "description": "Pide: Ingrese el tiempo de servicio (años) · Usted pertenece a la categoria A.",
-   "category": "estructuras",
-   "file": "evidencias/java/estructurasdedatos/programa21.java",
-   "language": "Java",
-   "origin": "estructurasdedatos"
-  },
-  {
-   "id": "estructuras-22",
    "title": "Chalupaprogram",
    "description": "Pide: cuantas horas trabajaste carnal · cuantos dias viniste?",
-   "category": "estructuras",
+   "category": "basicos",
    "file": "evidencias/java/estructurasdedatos/chalupaprogram.java",
    "language": "Java",
-   "origin": "estructurasdedatos"
+   "origin": "estructurasdedatos",
+   "id": "java-basicos-38"
   },
   {
-   "id": "estructuras-23",
-   "title": "Programa preexamen",
-   "description": "Programa de práctica en Java.",
-   "category": "estructuras",
-   "file": "evidencias/java/estructurasdedatos/programa_preexamen.java",
-   "language": "Java",
-   "origin": "estructurasdedatos"
-  },
-  {
-   "id": "estructuras-24",
    "title": "Programaexamen",
    "description": "Pide: dame el precio del platillo · dime la cantidad",
-   "category": "estructuras",
+   "category": "basicos",
    "file": "evidencias/java/estructurasdedatos/programaexamen.java",
    "language": "Java",
-   "origin": "estructurasdedatos"
+   "origin": "estructurasdedatos",
+   "id": "java-basicos-39"
   },
   {
-   "id": "estructuras-25",
    "title": "Programaexamenoficial",
    "description": "Pide: dame el precio de las manzanas · dame la cantidad de las manzanas",
-   "category": "estructuras",
+   "category": "basicos",
    "file": "evidencias/java/estructurasdedatos/programaexamenoficial.java",
    "language": "Java",
-   "origin": "estructurasdedatos"
+   "origin": "estructurasdedatos",
+   "id": "java-basicos-40"
   },
   {
-   "id": "estructuras-26",
    "title": "Programamota",
    "description": "Pide: cuantos KM recorriste vieja? · cuanta ltrs de gasolina te chingaste",
-   "category": "estructuras",
+   "category": "basicos",
    "file": "evidencias/java/estructurasdedatos/programamota.java",
    "language": "Java",
-   "origin": "estructurasdedatos"
+   "origin": "estructurasdedatos",
+   "id": "java-basicos-41"
   },
   {
-   "id": "estructuras-27",
    "title": "Programasanchatgpt",
    "description": "Pide: dame el precio de un producto · dame la cantidad de producto",
-   "category": "estructuras",
+   "category": "basicos",
    "file": "evidencias/java/estructurasdedatos/programasanchatgpt.java",
    "language": "Java",
-   "origin": "estructurasdedatos"
+   "origin": "estructurasdedatos",
+   "id": "java-basicos-42"
   },
   {
-   "id": "parcial2-1",
+   "title": "Programanuevo",
+   "description": "Pide: Ingrese su edad · edad no permitida",
+   "category": "selectividad",
+   "file": "evidencias/java/programas/programanuevo.java",
+   "language": "Java",
+   "origin": "programas",
+   "id": "java-selectividad-1"
+  },
+  {
+   "title": "Venta de lápices",
+   "description": "Calcula el total a pagar según la cantidad de lápices comprados.",
+   "category": "selectividad",
+   "file": "evidencias/java/estructurasdedatos/programa1.java",
+   "language": "Java",
+   "origin": "estructurasdedatos",
+   "id": "java-selectividad-2"
+  },
+  {
+   "title": "Programa 2",
+   "description": "Pide: Precio del traje · precio otiginal del traje: $",
+   "category": "selectividad",
+   "file": "evidencias/java/estructurasdedatos/programa2.java",
+   "language": "Java",
+   "origin": "estructurasdedatos",
+   "id": "java-selectividad-3"
+  },
+  {
+   "title": "Programa 3",
+   "description": "Pide: Ingrese el número de personas para el banquete · El costo por platillo es: $",
+   "category": "selectividad",
+   "file": "evidencias/java/estructurasdedatos/programa3.java",
+   "language": "Java",
+   "origin": "estructurasdedatos",
+   "id": "java-selectividad-4"
+  },
+  {
+   "title": "Programa 4",
+   "description": "Pide: Ingrese el numero de alumnos · Pago a la compania: $",
+   "category": "selectividad",
+   "file": "evidencias/java/estructurasdedatos/programa4.java",
+   "language": "Java",
+   "origin": "estructurasdedatos",
+   "id": "java-selectividad-5"
+  },
+  {
+   "title": "Programa 6",
+   "description": "Pide: Ingrese el tipo de hamburguesa (sencilla, doble o triple) · Ingrese el numero de hamburguesas",
+   "category": "selectividad",
+   "file": "evidencias/java/estructurasdedatos/programa6.java",
+   "language": "Java",
+   "origin": "estructurasdedatos",
+   "id": "java-selectividad-6"
+  },
+  {
+   "title": "Programa 7",
+   "description": "Pide: Ingresa una calve del 1 al 6 · Ingresa el costo de la materia prima",
+   "category": "selectividad",
+   "file": "evidencias/java/estructurasdedatos/programa7.java",
+   "language": "Java",
+   "origin": "estructurasdedatos",
+   "id": "java-selectividad-7"
+  },
+  {
+   "title": "Programa 8",
+   "description": "Pide: ingresa la cantidad de horas usadas en enteros en el estacionamiento · cantidad no valida",
+   "category": "selectividad",
+   "file": "evidencias/java/estructurasdedatos/programa8.java",
+   "language": "Java",
+   "origin": "estructurasdedatos",
+   "id": "java-selectividad-8"
+  },
+  {
+   "title": "Programa 9",
+   "description": "Pide: ¿Qué costo tiene el artículo? · Precio original",
+   "category": "selectividad",
+   "file": "evidencias/java/estructurasdedatos/programa9.java",
+   "language": "Java",
+   "origin": "estructurasdedatos",
+   "id": "java-selectividad-9"
+  },
+  {
+   "title": "Validación de edad y promedio",
+   "description": "Valida edad y promedio de calificación e imprime mensajes de error si no son válidos.",
+   "category": "selectividad",
+   "file": "evidencias/java/estructurasdedatos/programa10.java",
+   "language": "Java",
+   "origin": "estructurasdedatos",
+   "id": "java-selectividad-10"
+  },
+  {
+   "title": "Programa 11",
+   "description": "Pide: Ingrese su antiguedad en la empresa en anios · Ingrese su sueldo",
+   "category": "selectividad",
+   "file": "evidencias/java/estructurasdedatos/programa11.java",
+   "language": "Java",
+   "origin": "estructurasdedatos",
+   "id": "java-selectividad-11"
+  },
+  {
+   "title": "Programa 12",
+   "description": "Pide: ingrese poliza A O B · bebe alcohol?",
+   "category": "selectividad",
+   "file": "evidencias/java/estructurasdedatos/programa12.java",
+   "language": "Java",
+   "origin": "estructurasdedatos",
+   "id": "java-selectividad-12"
+  },
+  {
+   "title": "Programa 13",
+   "description": "Pide: Cuanto dinero tienes? · Cuanto cobra La Tortuga por kilometro?",
+   "category": "selectividad",
+   "file": "evidencias/java/estructurasdedatos/programa13.java",
+   "language": "Java",
+   "origin": "estructurasdedatos",
+   "id": "java-selectividad-13"
+  },
+  {
+   "title": "Programa 14",
+   "description": "Pide: Ingrese los años de antigüedad del empleado · El bono es de: $",
+   "category": "selectividad",
+   "file": "evidencias/java/estructurasdedatos/programa14.java",
+   "language": "Java",
+   "origin": "estructurasdedatos",
+   "id": "java-selectividad-14"
+  },
+  {
+   "title": "Programa 15",
+   "description": "Pide: Ingrese las horas trabajadas · tiempo de trabajo excedido",
+   "category": "selectividad",
+   "file": "evidencias/java/estructurasdedatos/programa15.java",
+   "language": "Java",
+   "origin": "estructurasdedatos",
+   "id": "java-selectividad-15"
+  },
+  {
+   "title": "Programa 16",
+   "description": "Pide: Ingrese el numero de alumnos · El costo del pasaje por alumno es: $",
+   "category": "selectividad",
+   "file": "evidencias/java/estructurasdedatos/programa16.java",
+   "language": "Java",
+   "origin": "estructurasdedatos",
+   "id": "java-selectividad-16"
+  },
+  {
+   "title": "Programa 17",
+   "description": "Pide: Ingrese la calificación (0-10) · la calificaicon es: A",
+   "category": "selectividad",
+   "file": "evidencias/java/estructurasdedatos/programa17.java",
+   "language": "Java",
+   "origin": "estructurasdedatos",
+   "id": "java-selectividad-17"
+  },
+  {
+   "title": "Programa 18",
+   "description": "Pide: Ingrese su sueldo · Su sueldo con aumento es",
+   "category": "selectividad",
+   "file": "evidencias/java/estructurasdedatos/programa18.java",
+   "language": "Java",
+   "origin": "estructurasdedatos",
+   "id": "java-selectividad-18"
+  },
+  {
+   "title": "Programa 20",
+   "description": "Pide: Ingrese un numero entero positivo mayor a cero · El numero es par",
+   "category": "selectividad",
+   "file": "evidencias/java/estructurasdedatos/programa20.java",
+   "language": "Java",
+   "origin": "estructurasdedatos",
+   "id": "java-selectividad-19"
+  },
+  {
+   "title": "Programa 21",
+   "description": "Pide: Ingrese el tiempo de servicio (años) · Usted pertenece a la categoria A.",
+   "category": "selectividad",
+   "file": "evidencias/java/estructurasdedatos/programa21.java",
+   "language": "Java",
+   "origin": "estructurasdedatos",
+   "id": "java-selectividad-20"
+  },
+  {
+   "title": "Programa preexamen",
+   "description": "Programa de práctica en Java.",
+   "category": "for",
+   "file": "evidencias/java/estructurasdedatos/programa_preexamen.java",
+   "language": "Java",
+   "origin": "estructurasdedatos",
+   "id": "java-for-1"
+  },
+  {
    "title": "Programa 1",
    "description": "Pide: Ingresa el valor de n · La suma de los pares es",
-   "category": "parcial2",
+   "category": "for",
    "file": "evidencias/java/segundoparcial-estructuras/programa1.java",
    "language": "Java",
-   "origin": "segundoparcial-estructuras"
+   "origin": "segundoparcial-estructuras",
+   "id": "java-for-2"
   },
   {
-   "id": "parcial2-2",
    "title": "Programa 2",
    "description": "Pide: Ingresa el valor de n · La suma de los impares es",
-   "category": "parcial2",
+   "category": "for",
    "file": "evidencias/java/segundoparcial-estructuras/programa2.java",
    "language": "Java",
-   "origin": "segundoparcial-estructuras"
+   "origin": "segundoparcial-estructuras",
+   "id": "java-for-3"
   },
   {
-   "id": "parcial2-3",
    "title": "Programa 3",
    "description": "Pide: Cuantos numeros ingresaras? · Ingresa el numero",
-   "category": "parcial2",
+   "category": "for",
    "file": "evidencias/java/segundoparcial-estructuras/programa3.java",
    "language": "Java",
-   "origin": "segundoparcial-estructuras"
+   "origin": "segundoparcial-estructuras",
+   "id": "java-for-4"
   },
   {
-   "id": "parcial2-4",
    "title": "Programa 4",
    "description": "Pide: Ingresa un numero",
-   "category": "parcial2",
+   "category": "for",
    "file": "evidencias/java/segundoparcial-estructuras/programa4.java",
    "language": "Java",
-   "origin": "segundoparcial-estructuras"
+   "origin": "segundoparcial-estructuras",
+   "id": "java-for-5"
   },
   {
-   "id": "parcial2-5",
    "title": "Programa 5",
    "description": "Pide: Cuantos focos hay en el lote? · Ingresa el color del foco",
-   "category": "parcial2",
+   "category": "for",
    "file": "evidencias/java/segundoparcial-estructuras/programa5.java",
    "language": "Java",
-   "origin": "segundoparcial-estructuras"
+   "origin": "segundoparcial-estructuras",
+   "id": "java-for-6"
   },
   {
-   "id": "parcial2-6",
    "title": "Programa 6",
    "description": "Pide: Cuantas calificaciones ingresaras? · Ingresa la calificacion",
-   "category": "parcial2",
+   "category": "for",
    "file": "evidencias/java/segundoparcial-estructuras/programa6.java",
    "language": "Java",
-   "origin": "segundoparcial-estructuras"
+   "origin": "segundoparcial-estructuras",
+   "id": "java-for-7"
   },
   {
-   "id": "parcial2-7",
    "title": "Programa 7",
    "description": "Pide: Cuantos articulos compraras? · Precio del articulo",
-   "category": "parcial2",
+   "category": "for",
    "file": "evidencias/java/segundoparcial-estructuras/programa7.java",
    "language": "Java",
-   "origin": "segundoparcial-estructuras"
+   "origin": "segundoparcial-estructuras",
+   "id": "java-for-8"
   },
   {
-   "id": "parcial2-8",
    "title": "Programa 8",
    "description": "Pide: Cuantas personas hay en el grupo? · Ingresa la estatura de la persona",
-   "category": "parcial2",
+   "category": "for",
    "file": "evidencias/java/segundoparcial-estructuras/programa8.java",
    "language": "Java",
-   "origin": "segundoparcial-estructuras"
+   "origin": "segundoparcial-estructuras",
+   "id": "java-for-9"
   },
   {
-   "id": "parcial2-9",
    "title": "Programa 9",
    "description": "Pide: Cuantos productos compraras? · Precio del producto",
-   "category": "parcial2",
+   "category": "for",
    "file": "evidencias/java/segundoparcial-estructuras/programa9.java",
    "language": "Java",
-   "origin": "segundoparcial-estructuras"
+   "origin": "segundoparcial-estructuras",
+   "id": "java-for-10"
   },
   {
-   "id": "parcial2-10",
    "title": "Programa 10",
    "description": "Pide: Cuantos productos compraste? · Nombre del producto",
-   "category": "parcial2",
+   "category": "for",
    "file": "evidencias/java/segundoparcial-estructuras/programa10.java",
    "language": "Java",
-   "origin": "segundoparcial-estructuras"
+   "origin": "segundoparcial-estructuras",
+   "id": "java-for-11"
   },
   {
-   "id": "parcial2-11",
    "title": "Ejemplopizarron",
    "description": "Pide: ingrese el numero en el que va a iniciar la tabla · ingrese el numero en el que termina esa tabla we",
-   "category": "parcial2",
+   "category": "for",
    "file": "evidencias/java/segundoparcial-estructuras/ejemplopizarron.java",
    "language": "Java",
-   "origin": "segundoparcial-estructuras"
+   "origin": "segundoparcial-estructuras",
+   "id": "java-for-12"
   },
   {
-   "id": "parcial2-12",
-   "title": "Ejemplowhile 2",
-   "description": "Pide: Ingrese un color · El color es amarillo",
-   "category": "parcial2",
-   "file": "evidencias/java/segundoparcial-estructuras/ejemplowhile2.java",
-   "language": "Java",
-   "origin": "segundoparcial-estructuras"
-  },
-  {
-   "id": "parcial2-13",
    "title": "Ejercicio 33",
    "description": "Programa de práctica en Java.",
-   "category": "parcial2",
+   "category": "for",
    "file": "evidencias/java/segundoparcial-estructuras/ejercicio33.java",
    "language": "Java",
-   "origin": "segundoparcial-estructuras"
+   "origin": "segundoparcial-estructuras",
+   "id": "java-for-13"
   },
   {
-   "id": "parcial2-14",
    "title": "Jejeje",
    "description": "Pide: dime la cantidad de lineas · 1_2_3_4_5",
-   "category": "parcial2",
+   "category": "for",
    "file": "evidencias/java/segundoparcial-estructuras/jejeje.java",
    "language": "Java",
-   "origin": "segundoparcial-estructuras"
+   "origin": "segundoparcial-estructuras",
+   "id": "java-for-14"
   },
   {
-   "id": "parcial2-15",
    "title": "Programaejercicio",
    "description": "Pide: ingrese el numero en el que va a iniciar la tabla · ingrese el numero en el que termina esa tabla we",
-   "category": "parcial2",
+   "category": "for",
    "file": "evidencias/java/segundoparcial-estructuras/programaejercicio.java",
    "language": "Java",
-   "origin": "segundoparcial-estructuras"
+   "origin": "segundoparcial-estructuras",
+   "id": "java-for-15"
   },
   {
-   "id": "parcial2-16",
    "title": "Programajorge 2",
    "description": "Pide: Cuantos focos son del lote? · Ingresa el color del foco",
-   "category": "parcial2",
+   "category": "for",
    "file": "evidencias/java/segundoparcial-estructuras/programajorge2.java",
    "language": "Java",
-   "origin": "segundoparcial-estructuras"
+   "origin": "segundoparcial-estructuras",
+   "id": "java-for-16"
   },
   {
-   "id": "parcial2-17",
    "title": "Programaprofejorge",
    "description": "Pide: cuantos numeros vas a ingresar carnal? · ingresa el numero",
-   "category": "parcial2",
+   "category": "for",
    "file": "evidencias/java/segundoparcial-estructuras/programaprofejorge.java",
    "language": "Java",
-   "origin": "segundoparcial-estructuras"
+   "origin": "segundoparcial-estructuras",
+   "id": "java-for-17"
   },
   {
-   "id": "parcial2-18",
    "title": "Programa repaso",
    "description": "Imprime la tabla de multiplicar del 5 con un ciclo for.",
-   "category": "parcial2",
+   "category": "for",
    "file": "evidencias/java/segundoparcial-estructuras/programarepaso.java",
    "language": "Java",
-   "origin": "segundoparcial-estructuras"
+   "origin": "segundoparcial-estructuras",
+   "id": "java-for-18"
   },
   {
-   "id": "parcial2-19",
+   "title": "Ejemplowhile 2",
+   "description": "Pide: Ingrese un color · El color es amarillo",
+   "category": "while",
+   "file": "evidencias/java/segundoparcial-estructuras/ejemplowhile2.java",
+   "language": "Java",
+   "origin": "segundoparcial-estructuras",
+   "id": "java-while-1"
+  },
+  {
    "title": "Whilejemplo",
    "description": "Pide: Ingresa un numero",
-   "category": "parcial2",
+   "category": "while",
    "file": "evidencias/java/segundoparcial-estructuras/whilejemplo.java",
    "language": "Java",
-   "origin": "segundoparcial-estructuras"
+   "origin": "segundoparcial-estructuras",
+   "id": "java-while-2"
   },
   {
-   "id": "parcial2-20",
    "title": "Whilejemplo 2",
    "description": "Pide: Ingresa el numero a multiplicar · ingresa el numero de la tabla de inicio",
-   "category": "parcial2",
+   "category": "while",
    "file": "evidencias/java/segundoparcial-estructuras/whilejemplo2.java",
    "language": "Java",
-   "origin": "segundoparcial-estructuras"
+   "origin": "segundoparcial-estructuras",
+   "id": "java-while-3"
   },
   {
-   "id": "while-1",
    "title": "Suma hasta cero (while)",
    "description": "Suma números ingresados por el usuario hasta que se introduzca 0.",
    "category": "while",
    "file": "evidencias/java/programaswhile/programa1.java",
    "language": "Java",
-   "origin": "programaswhile"
+   "origin": "programaswhile",
+   "id": "java-while-4"
   },
   {
-   "id": "while-2",
    "title": "Programa 2",
    "description": "Pide: Ingresa un número",
    "category": "while",
    "file": "evidencias/java/programaswhile/programa2.java",
    "language": "Java",
-   "origin": "programaswhile"
+   "origin": "programaswhile",
+   "id": "java-while-5"
   },
   {
-   "id": "while-3",
    "title": "Encuentro en el kilómetro (while)",
    "description": "Calcula en qué kilómetro se encuentran dos vehículos que salen en direcciones opuestas.",
    "category": "while",
    "file": "evidencias/java/programaswhile/programa3.java",
    "language": "Java",
-   "origin": "programaswhile"
+   "origin": "programaswhile",
+   "id": "java-while-6"
   },
   {
-   "id": "while-4",
    "title": "Programa 4",
    "description": "Pide: Ingresa la contrasena · Acceso permitido",
    "category": "while",
    "file": "evidencias/java/programaswhile/programa4.java",
    "language": "Java",
-   "origin": "programaswhile"
+   "origin": "programaswhile",
+   "id": "java-while-7"
   },
   {
-   "id": "while-5",
    "title": "Programa while adicional",
    "description": "Ejercicio de ciclo while del material de clase.",
    "category": "while",
    "file": "evidencias/java/programaswhile/programa5.java",
    "language": "Java",
-   "origin": "programaswhile"
+   "origin": "programaswhile",
+   "id": "java-while-8"
   },
   {
-   "id": "while-6",
    "title": "Programa 6",
    "description": "Pide: Ingresa un numero · La suma es",
    "category": "while",
    "file": "evidencias/java/programaswhile/programa6.java",
    "language": "Java",
-   "origin": "programaswhile"
+   "origin": "programaswhile",
+   "id": "java-while-9"
   },
   {
-   "id": "while-7",
    "title": "Programa 7",
    "description": "Pide: Adivina el numero secreto · Intenta de nuevo",
    "category": "while",
    "file": "evidencias/java/programaswhile/programa7.java",
    "language": "Java",
-   "origin": "programaswhile"
+   "origin": "programaswhile",
+   "id": "java-while-10"
   },
   {
-   "id": "while-8",
    "title": "Programa 8",
    "description": "Programa de práctica en Java.",
    "category": "while",
    "file": "evidencias/java/programaswhile/programa8.java",
    "language": "Java",
-   "origin": "programaswhile"
+   "origin": "programaswhile",
+   "id": "java-while-11"
   },
   {
-   "id": "while-9",
    "title": "Programa 9",
    "description": "Pide: Ingresa una distancia en km · Metros",
    "category": "while",
    "file": "evidencias/java/programaswhile/programa9.java",
    "language": "Java",
-   "origin": "programaswhile"
+   "origin": "programaswhile",
+   "id": "java-while-12"
   },
   {
-   "id": "while-10",
    "title": "Programa 10",
    "description": "Pide: --- CAJERO AUTOMÁTICO --- · 1. Consultar saldo",
    "category": "while",
    "file": "evidencias/java/programaswhile/programa10.java",
    "language": "Java",
-   "origin": "programaswhile"
+   "origin": "programaswhile",
+   "id": "java-while-13"
   },
   {
-   "id": "dowhile-1",
    "title": "Suma hasta cero (do-while)",
    "description": "Suma números con do-while hasta que el usuario ingrese 0.",
    "category": "dowhile",
    "file": "evidencias/java/programasdowhile/programa1.java",
    "language": "Java",
-   "origin": "programasdowhile"
+   "origin": "programasdowhile",
+   "id": "java-dowhile-1"
   },
   {
-   "id": "dowhile-2",
    "title": "Programa 2",
    "description": "Pide: Ingresa un numero",
    "category": "dowhile",
    "file": "evidencias/java/programasdowhile/programa2.java",
    "language": "Java",
-   "origin": "programasdowhile"
+   "origin": "programasdowhile",
+   "id": "java-dowhile-2"
   },
   {
-   "id": "dowhile-3",
    "title": "Encuentro en el kilómetro (do-while)",
    "description": "Variante con do-while del problema de dos vehículos.",
    "category": "dowhile",
    "file": "evidencias/java/programasdowhile/programa3.java",
    "language": "Java",
-   "origin": "programasdowhile"
+   "origin": "programasdowhile",
+   "id": "java-dowhile-3"
   },
   {
-   "id": "dowhile-4",
    "title": "Programa 4",
    "description": "Pide: Ingresa la contrasena · Acceso permitido",
    "category": "dowhile",
    "file": "evidencias/java/programasdowhile/programa4.java",
    "language": "Java",
-   "origin": "programasdowhile"
+   "origin": "programasdowhile",
+   "id": "java-dowhile-4"
   },
   {
-   "id": "dowhile-5",
    "title": "Programa do-while adicional",
    "description": "Ejercicio de ciclo do-while del material de clase.",
    "category": "dowhile",
    "file": "evidencias/java/programasdowhile/programa5.java",
    "language": "Java",
-   "origin": "programasdowhile"
+   "origin": "programasdowhile",
+   "id": "java-dowhile-5"
   },
   {
-   "id": "dowhile-6",
    "title": "Programa 6",
    "description": "Pide: Ingresa un numero positivo · La suma es",
    "category": "dowhile",
    "file": "evidencias/java/programasdowhile/programa6.java",
    "language": "Java",
-   "origin": "programasdowhile"
+   "origin": "programasdowhile",
+   "id": "java-dowhile-6"
   },
   {
-   "id": "dowhile-7",
    "title": "Programa 7",
    "description": "Pide: Adivina el numero secreto · Intenta de nuevo",
    "category": "dowhile",
    "file": "evidencias/java/programasdowhile/programa7.java",
    "language": "Java",
-   "origin": "programasdowhile"
+   "origin": "programasdowhile",
+   "id": "java-dowhile-7"
   },
   {
-   "id": "dowhile-8",
    "title": "Programa 8",
    "description": "Programa de práctica en Java.",
    "category": "dowhile",
    "file": "evidencias/java/programasdowhile/programa8.java",
    "language": "Java",
-   "origin": "programasdowhile"
+   "origin": "programasdowhile",
+   "id": "java-dowhile-8"
   },
   {
-   "id": "dowhile-9",
    "title": "Programa 9",
    "description": "Pide: Ingresa la distancia en km (negativa para salir) · Metros",
    "category": "dowhile",
    "file": "evidencias/java/programasdowhile/programa9.java",
    "language": "Java",
-   "origin": "programasdowhile"
+   "origin": "programasdowhile",
+   "id": "java-dowhile-9"
   },
   {
-   "id": "dowhile-10",
    "title": "Programa 10",
    "description": "Pide: --- CAJERO AUTOMATICO --- · 1. Consultar saldo",
    "category": "dowhile",
    "file": "evidencias/java/programasdowhile/programa10.java",
    "language": "Java",
-   "origin": "programasdowhile"
+   "origin": "programasdowhile",
+   "id": "java-dowhile-10"
   },
   {
-   "id": "arreglos-1",
    "title": "Arreglo sin números repetidos",
    "description": "Llena un arreglo de 10 números evitando repeticiones y muestra el mayor.",
    "category": "arreglos",
    "file": "evidencias/java/programasarreglos/programa1.java",
    "language": "Java",
-   "origin": "programasarreglos"
+   "origin": "programasarreglos",
+   "id": "java-arreglos-1"
   },
   {
-   "id": "arreglos-2",
    "title": "Programa 2",
    "description": "Pide: Cantidad de valores (N) · Valor",
    "category": "arreglos",
    "file": "evidencias/java/programasarreglos/programa2.java",
    "language": "Java",
-   "origin": "programasarreglos"
+   "origin": "programasarreglos",
+   "id": "java-arreglos-2"
   },
   {
-   "id": "arreglos-3",
    "title": "Empleados con mayor sueldo",
    "description": "Almacena nombres y sueldos y determina quiénes ganan más.",
    "category": "arreglos",
    "file": "evidencias/java/programasarreglos/programa3.java",
    "language": "Java",
-   "origin": "programasarreglos"
+   "origin": "programasarreglos",
+   "id": "java-arreglos-3"
   },
   {
-   "id": "arreglos-4",
    "title": "Programa 4",
    "description": "Pide: Ingresa el numero · Ingresa el divisor",
    "category": "arreglos",
    "file": "evidencias/java/programasarreglos/programa4.java",
    "language": "Java",
-   "origin": "programasarreglos"
+   "origin": "programasarreglos",
+   "id": "java-arreglos-4"
   },
   {
-   "id": "arreglos-5",
    "title": "Lista ordenada sin repeticiones",
    "description": "Lee un arreglo ordenado y elimina los elementos repetidos.",
    "category": "arreglos",
    "file": "evidencias/java/programasarreglos/programa5.java",
    "language": "Java",
-   "origin": "programasarreglos"
+   "origin": "programasarreglos",
+   "id": "java-arreglos-5"
   },
   {
-   "id": "arreglos-6",
    "title": "Programa 6",
    "description": "Programa de práctica en Java.",
    "category": "arreglos",
    "file": "evidencias/java/programasarreglos/programa6.java",
    "language": "Java",
-   "origin": "programasarreglos"
+   "origin": "programasarreglos",
+   "id": "java-arreglos-6"
   },
   {
-   "id": "arreglos-7",
    "title": "Programa 7",
    "description": "Pide: Ingresa el numero · Numeros ordenados de mayor a menor",
    "category": "arreglos",
    "file": "evidencias/java/programasarreglos/programa7.java",
    "language": "Java",
-   "origin": "programasarreglos"
+   "origin": "programasarreglos",
+   "id": "java-arreglos-7"
   },
   {
-   "id": "arreglos-8",
    "title": "Programa 8",
    "description": "Pide: Ingresa el numero · Suma",
    "category": "arreglos",
    "file": "evidencias/java/programasarreglos/programa8.java",
    "language": "Java",
-   "origin": "programasarreglos"
+   "origin": "programasarreglos",
+   "id": "java-arreglos-8"
   },
   {
-   "id": "arreglos-9",
    "title": "Programa 9",
    "description": "Pide: Impares del 1 al 100 en orden descendente",
    "category": "arreglos",
    "file": "evidencias/java/programasarreglos/programa9.java",
    "language": "Java",
-   "origin": "programasarreglos"
+   "origin": "programasarreglos",
+   "id": "java-arreglos-9"
   },
   {
-   "id": "arreglos-10",
    "title": "Programa 10",
    "description": "Pide: Llenar primer arreglo · Arreglo 1 [",
    "category": "arreglos",
    "file": "evidencias/java/programasarreglos/programa10.java",
    "language": "Java",
-   "origin": "programasarreglos"
+   "origin": "programasarreglos",
+   "id": "java-arreglos-10"
   },
   {
-   "id": "arreglos-11",
    "title": "Programa 11",
    "description": "Pide: Cantidad de numeros a ingresar · Ingresa numero (positivo o negativo)",
    "category": "arreglos",
    "file": "evidencias/java/programasarreglos/programa11.java",
    "language": "Java",
-   "origin": "programasarreglos"
+   "origin": "programasarreglos",
+   "id": "java-arreglos-11"
   },
   {
-   "id": "arreglos-12",
    "title": "Programa 100numeros",
    "description": "Programa de práctica en Java.",
    "category": "arreglos",
    "file": "evidencias/java/programasarreglos/programa100numeros.java",
    "language": "Java",
-   "origin": "programasarreglos"
+   "origin": "programasarreglos",
+   "id": "java-arreglos-12"
   },
   {
-   "id": "arreglos-13",
    "title": "Programacantidad",
    "description": "Pide: cuantos numeros desea imprimir?",
    "category": "arreglos",
    "file": "evidencias/java/programasarreglos/programacantidad.java",
    "language": "Java",
-   "origin": "programasarreglos"
+   "origin": "programasarreglos",
+   "id": "java-arreglos-13"
   },
   {
-   "id": "arreglos-14",
    "title": "Programahorita",
    "description": "Programa de práctica en Java.",
    "category": "arreglos",
    "file": "evidencias/java/programasarreglos/programahorita.java",
    "language": "Java",
-   "origin": "programasarreglos"
+   "origin": "programasarreglos",
+   "id": "java-arreglos-14"
   },
   {
-   "id": "arreglos-15",
    "title": "Programaimp",
    "description": "Programa de práctica en Java.",
    "category": "arreglos",
    "file": "evidencias/java/programasarreglos/programaimp.java",
    "language": "Java",
-   "origin": "programasarreglos"
+   "origin": "programasarreglos",
+   "id": "java-arreglos-15"
   },
   {
-   "id": "arreglos-16",
    "title": "Programanumeros",
    "description": "Pide: Este arreglo tiene 10 posiciones · Ingrese el numero",
    "category": "arreglos",
    "file": "evidencias/java/programasarreglos/programanumeros.java",
    "language": "Java",
-   "origin": "programasarreglos"
+   "origin": "programasarreglos",
+   "id": "java-arreglos-16"
   },
   {
-   "id": "arreglos-17",
    "title": "Programaya",
    "description": "Pide: Ingrese el número de alumnos de la clase · --- Captura de notas ---",
    "category": "arreglos",
    "file": "evidencias/java/programasarreglos/programaya.java",
    "language": "Java",
-   "origin": "programasarreglos"
+   "origin": "programasarreglos",
+   "id": "java-arreglos-17"
   },
   {
-   "id": "arreglos-18",
+   "title": "Programa 1",
+   "description": "Pide: Cuantos numeros desea ingresar (maximo 30) · Ingrese el numero",
+   "category": "arreglos",
+   "file": "evidencias/java/chamba3delatarde/programa1.java",
+   "language": "Java",
+   "origin": "chamba3delatarde",
+   "id": "java-arreglos-18"
+  },
+  {
+   "title": "Programa 2",
+   "description": "Pide: Ingrese el numero · Cantidad de positivos",
+   "category": "arreglos",
+   "file": "evidencias/java/chamba3delatarde/programa2.java",
+   "language": "Java",
+   "origin": "chamba3delatarde",
+   "id": "java-arreglos-19"
+  },
+  {
+   "title": "Programa 4",
+   "description": "Pide: Arreglo original · Arreglo A (negativos)",
+   "category": "arreglos",
+   "file": "evidencias/java/chamba3delatarde/programa4.java",
+   "language": "Java",
+   "origin": "chamba3delatarde",
+   "id": "java-arreglos-20"
+  },
+  {
+   "title": "Programa 5",
+   "description": "Pide: Cuantos numeros desea ingresar · Ingrese el numero",
+   "category": "arreglos",
+   "file": "evidencias/java/chamba3delatarde/programa5.java",
+   "language": "Java",
+   "origin": "chamba3delatarde",
+   "id": "java-arreglos-21"
+  },
+  {
    "title": "Programa 12",
    "description": "Pide: Ingresa el numero · Numero a buscar",
    "category": "arreglos",
    "file": "evidencias/java/varios/programa12.java",
    "language": "Java",
-   "origin": "varios"
-  },
-  {
-   "id": "chamba-1",
-   "title": "Programa 1",
-   "description": "Pide: Cuantos numeros desea ingresar (maximo 30) · Ingrese el numero",
-   "category": "chamba",
-   "file": "evidencias/java/chamba3delatarde/programa1.java",
-   "language": "Java",
-   "origin": "chamba3delatarde"
-  },
-  {
-   "id": "chamba-2",
-   "title": "Programa 2",
-   "description": "Pide: Ingrese el numero · Cantidad de positivos",
-   "category": "chamba",
-   "file": "evidencias/java/chamba3delatarde/programa2.java",
-   "language": "Java",
-   "origin": "chamba3delatarde"
-  },
-  {
-   "id": "chamba-3",
-   "title": "Programa 4",
-   "description": "Pide: Arreglo original · Arreglo A (negativos)",
-   "category": "chamba",
-   "file": "evidencias/java/chamba3delatarde/programa4.java",
-   "language": "Java",
-   "origin": "chamba3delatarde"
-  },
-  {
-   "id": "chamba-4",
-   "title": "Programa 5",
-   "description": "Pide: Cuantos numeros desea ingresar · Ingrese el numero",
-   "category": "chamba",
-   "file": "evidencias/java/chamba3delatarde/programa5.java",
-   "language": "Java",
-   "origin": "chamba3delatarde"
+   "origin": "varios",
+   "id": "java-arreglos-22"
   }
  ]
 }

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Descuento de articulos</title>
+</head>
+<body>
+
+    <h2>Descuento de articulos</h2>
+
+    <script>
+        let n = parseInt(prompt("Cuantos articulos compraras?"));
+        let precio, descuento, total, pago = 0;
+
+        for (let i = 1; i <= n; i++) {
+            precio = parseFloat(prompt("Precio del articulo " + i + ":"));
+
+            if (precio >= 200) {
+                descuento = precio * 0.15;
+            } else if (precio > 100) {
+                descuento = precio * 0.12;
+            } else {
+                descuento = precio * 0.10;
+            }
+
+            total = precio - descuento;
+            pago = pago + total;
+
+            alert("Precio: $" + precio +
+                  "\nDescuento: $" + descuento +
+                  "\nTotal del articulo: $" + total);
+        }
+
+        alert("Total a pagar: $" + pago);
+    </script>
+
+</body>
+</html>

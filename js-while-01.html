@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 1</title>
+</head>
+<body>
+<script>
+    let numero = parseInt(prompt("Ingresa un número (0 para terminar):"));
+    let suma = 0;
+
+    while (numero !== 0) {
+        suma += numero;
+        numero = parseInt(prompt("Ingresa otro número (0 para terminar):"));
+    }
+
+    alert("La suma es: " + suma);
+</script>
+</body>
+</html>

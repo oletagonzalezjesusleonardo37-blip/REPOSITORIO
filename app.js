@@ -1,23 +1,30 @@
 const $ = (s, c = document) => c.querySelector(s);
 const $$ = (s, c = document) => [...c.querySelectorAll(s)];
 
-const categoryNames = { all: "Todos", practicas: "Prácticas", estructuras: "Estructuras de datos", parcial2: "2.º parcial", while: "Ciclos while", dowhile: "Do while", arreglos: "Arreglos", chamba: "Chamba de la tarde" };
+const categoryNames = { all: "Todos", basicos: "Básicos", selectividad: "Selectividad", for: "Ciclos For", while: "Ciclos While", dowhile: "Do While", arreglos: "Arreglos", listas: "Listas" };
 
-let catalog = window.CATALOGO || { java: [] };   // respaldo; se actualiza desde proyectos.json
-let activeLang = "java", activeCategory = "all", searchTerm = "", currentProject = null, currentCode = "";
+let catalog = window.CATALOGO || { js: [], java: [] };   // respaldo; se actualiza desde proyectos.json
+let activeLang = "js", activeCategory = "all", searchTerm = "", currentProject = null, currentCode = "";
 
-const runUrl = p => `ejecutar.html?file=${encodeURIComponent(p.file)}`;
+const isJs = p => p.language === "JavaScript";
+const runUrl = p => isJs(p) ? p.file : `ejecutar.html?file=${encodeURIComponent(p.file)}`;
 const escapeHtml = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
 async function init() {
   render();
   try {
     const res = await fetch("proyectos.json");
-    if (res.ok) { const data = await res.json(); if (data && data.java) { catalog = data; render(); } }
+    if (res.ok) { const data = await res.json(); if (data && (data.js || data.java)) { catalog = data; render(); } }
   } catch (e) { /* se usa el respaldo */ }
 }
 
+function syncCategories() {
+  const list = catalog[activeLang] || [];
+  $$(".category-filters .filter").forEach(b => { const c = b.dataset.category; b.style.display = (c === "all" || list.some(p => p.category === c)) ? "" : "none"; });
+}
+
 function render() {
+  syncCategories();
   const list = catalog[activeLang] || [];
   const filtered = list.filter(p => {
     const okCat = activeCategory === "all" || p.category === activeCategory;
@@ -41,7 +48,7 @@ function render() {
         <p>${escapeHtml(p.description)}</p>
         <div class="card-bottom">
           <button class="small-btn" data-details="${p.id}">Ver detalles</button>
-          <a class="small-btn primary run-link" href="${runUrl(p)}" target="_blank" rel="noopener">▶ Ejecutar</a>
+          <a class="small-btn primary ${isJs(p) ? "" : "run-link"}" href="${runUrl(p)}" target="_blank" rel="noopener">▶ Ejecutar</a>
           <a class="small-btn" href="#" data-dl="${p.file}">Descargar</a>
         </div>
       </article>`).join("")}</div>`).join("");
@@ -58,7 +65,7 @@ async function openProject(id, tab = "detalles") {
   $("#modal-description").textContent = p.description;
   const name = p.file.split("/").pop();
   $("#modal-download").href = "#"; $("#modal-download").dataset.dl = p.file;
-  $("#modal-run").href = runUrl(p);
+  $("#modal-run").href = runUrl(p); $("#modal-run").classList.toggle("run-link", !isJs(p));
   $("#code-filename").textContent = name;
   $("#modal-code").textContent = "Cargando código…";
   currentCode = (window.FUENTES && window.FUENTES[p.file]) || "";
@@ -85,6 +92,13 @@ async function copyCode() {
 $("#menu-btn").addEventListener("click", () => $("#nav-links").classList.toggle("open"));
 $$(".nav-links a").forEach(a => a.addEventListener("click", () => $("#nav-links").classList.remove("open")));
 
+$$("[data-lang]").forEach(b => b.addEventListener("click", () => {
+  activeLang = b.dataset.lang; activeCategory = "all";
+  $$("[data-lang]").forEach(x => x.classList.toggle("active", x === b));
+  $("#language-heading").textContent = activeLang === "js" ? "Proyectos JavaScript" : "Proyectos Java";
+  $$(".category-filters .filter").forEach(x => x.classList.toggle("active", x.dataset.category === "all"));
+  render();
+}));
 $$(".category-filters .filter").forEach(b => b.addEventListener("click", () => {
   activeCategory = b.dataset.category;
   $$(".category-filters .filter").forEach(x => x.classList.toggle("active", x === b));
@@ -109,7 +123,7 @@ async function descargar(file) {
 }
 document.addEventListener("click", e => { const d = e.target.closest("[data-dl]"); if (d) { e.preventDefault(); descargar(d.dataset.dl); } });
 
-/* «Ejecutar» abre una segunda ventana; si el navegador la bloquea, se abre como pestaña */
+/* Java: «Ejecutar» abre una segunda ventana (si el navegador la bloquea, se abre como pestaña). JavaScript: pestaña nueva. */
 document.addEventListener("click", e => {
   const a = e.target.closest(".run-link"); if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
   const w = Math.min(1200, screen.availWidth - 60), h = Math.min(760, screen.availHeight - 80);

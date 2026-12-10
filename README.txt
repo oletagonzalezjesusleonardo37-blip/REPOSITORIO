@@ -2,12 +2,13 @@ PORTAFOLIO DE EVIDENCIAS – Estructura de Datos
 Universidad Tecnológica de Escuinapa (UTESC)
 
 CONTENIDO
-- 125 programas en Java (tus programas reales). Se quitaron los ejemplos de JavaScript.
-- Organizados por apartado: Prácticas, Estructuras de datos, 2.º parcial, Ciclos while, Do while, Arreglos y Chamba de la tarde (en orden por número).
+- 125 programas en Java y 55 en JavaScript (tus programas reales).
+- Organizados por apartado: Básicos, Selectividad, Ciclos For, While, Do While, Arreglos y Listas (solo se muestran los que tienen programas).
 - Cada tarjeta tiene: Ver detalles · ▶ Ejecutar · Descargar.
 
 CÓMO SE EJECUTAN
-- Botón «▶ Ejecutar»: abre una segunda ventana (ejecutar.html) con el código a la izquierda
+- JavaScript: «▶ Ejecutar» abre el programa directo en una pestaña nueva (archivos js-*.html).
+- Java: «▶ Ejecutar» abre una segunda ventana (ejecutar.html) con el código a la izquierda
   y una consola a la derecha. Cuando el programa pide datos (Scanner o prompt), escribes
   en la propia consola y pulsas Enter.
 - Java: se ejecuta con javalite.js, un intérprete de Java incluido en el portafolio.
@@ -21,7 +22,7 @@ PUBLICAR EN GITHUB PAGES
 2. Settings → Pages → Deploy from a branch → main / (root).
 
 ESTRUCTURA
-Todos los archivos van sueltos en la raíz (sin carpetas):
+Todos los archivos van sueltos en la raíz (sin carpetas). Los programas de JavaScript son los js-*.html:
 app.js        (lógica del portafolio)
 javalite.js   (intérprete de Java)
 proyectos.json (lista de programas: títulos y descripciones; puedes editarlos)
@@ -31,4 +32,4 @@ datos.js  (aquí va el código de los 125 programas; no hace falta subir la carp
 CAMBIAR TÍTULOS O AGREGAR PROGRAMAS
 1. Agrega el código del programa en datos.js (dentro de FUENTES).
 2. Agrega o edita su entrada en proyectos.json (id, title, description, category, file, language).
-   Categorías: practicas, estructuras, parcial2, while, dowhile, arreglos, chamba.
+   Categorías: basicos, selectividad, for, while, dowhile, arreglos, listas.

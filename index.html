@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Portafolio académico de evidencias de programación en Java. Ejecuta los programas directamente en el navegador.">
+<meta name="description" content="Portafolio académico de evidencias de programación en JavaScript y Java. Ejecuta los programas directamente en el navegador.">
 <meta name="theme-color" content="#0f172a">
 <title>Portafolio de Evidencias | Estructura de Datos</title>
 <link rel="icon" href="jesus.svg" type="image/svg+xml">
@@ -26,7 +26,7 @@
   <section class="hero container">
     <span class="eyebrow">Universidad Tecnológica de Escuinapa · UTESC</span>
     <h1>Portafolio de Evidencias de Estructura de Datos</h1>
-    <p class="lead">Prácticas y ejercicios de programación en <strong>Java</strong>. Explora, visualiza el código y <strong>ejecuta los programas</strong> directamente desde el navegador.</p>
+    <p class="lead">Prácticas y ejercicios de programación en <strong>JavaScript</strong> y <strong>Java</strong>. Explora, visualiza el código y <strong>ejecuta los programas</strong> directamente desde el navegador.</p>
     <div class="hero-actions">
       <a class="btn" href="#proyectos">Explorar y ejecutar proyectos ↓</a>
       <a class="btn secondary" href="README.txt" download>Guía del portafolio</a>
@@ -91,29 +91,33 @@
     <div class="section-head">
       <div>
         <span class="eyebrow">Prácticas y ejercicios</span>
-        <h2 id="language-heading">Proyectos en Java</h2>
+        <h2 id="language-heading">Proyectos JavaScript</h2>
       </div>
       <p class="muted">Filtra, busca, visualiza el código y ejecuta los programas.</p>
     </div>
 
     <div class="notice">
-      <strong>Ejecución en una segunda ventana:</strong>
-      Pulsa <strong>Ejecutar</strong> en cualquier programa y se abrirá una ventana nueva con el código y una consola donde se ejecuta y puedes escribir los datos que pide. No necesitas instalar ni compilar nada.
+      <strong>Cómo se ejecutan:</strong>
+      Los programas de <strong>JavaScript</strong> se abren directo en una <strong>pestaña nueva</strong> y se ejecutan en el navegador. Los de <strong>Java</strong> se abren en una <strong>ventana nueva</strong> con su código y una consola donde escribes los datos que pide. No necesitas instalar ni compilar nada.
     </div>
 
     <div class="toolbar">
+      <div class="filters lang-filters">
+        <button class="filter active" data-lang="js">JavaScript</button>
+        <button class="filter" data-lang="java">Java</button>
+      </div>
       <input id="search" class="search" type="search" placeholder="Buscar proyecto por título o descripción..." aria-label="Buscar proyectos">
     </div>
 
     <div class="filters category-filters">
       <button class="filter active" data-category="all">Todos</button>
-      <button class="filter" data-category="practicas">Prácticas</button>
-      <button class="filter" data-category="estructuras">Estructuras de datos</button>
-      <button class="filter" data-category="parcial2">2.º parcial</button>
-      <button class="filter" data-category="while">Ciclos while</button>
-      <button class="filter" data-category="dowhile">Do while</button>
+      <button class="filter" data-category="basicos">Básicos</button>
+      <button class="filter" data-category="selectividad">Selectividad</button>
+      <button class="filter" data-category="for">Ciclos For</button>
+      <button class="filter" data-category="while">Ciclos While</button>
+      <button class="filter" data-category="dowhile">Do While</button>
       <button class="filter" data-category="arreglos">Arreglos</button>
-      <button class="filter" data-category="chamba">Chamba de la tarde</button>
+      <button class="filter" data-category="listas">Listas</button>
     </div>
 
     <div class="project-grid" id="project-grid" aria-live="polite">
@@ -126,13 +130,14 @@
       <span class="eyebrow">Información</span>
       <h2>Acerca del portafolio</h2>
       <p class="muted">
-        Este sitio reúne los programas en Java realizados en clase, organizados por apartado: prácticas, estructuras de datos, segundo parcial, ciclos while y do-while, arreglos y la chamba de la tarde.
-        Cada programa se puede <strong>ejecutar en una segunda ventana</strong> con su propia consola interactiva.
+        Este sitio reúne ejercicios organizados por lenguaje y tema: básicos, selectividad, ciclos for, while y do-while, arreglos y listas.
+        Cada programa se puede <strong>ejecutar</strong> directamente desde el navegador: JavaScript en una pestaña nueva y Java en una ventana con su propia consola.
         Para agregar nuevas evidencias, incorpora el archivo fuente en la carpeta correspondiente y actualiza <code>js/proyectos.json</code>.
       </p>
       <div class="tags">
         <span class="tag">HTML5</span>
         <span class="tag">CSS3</span>
+        <span class="tag">JavaScript</span>
         <span class="tag">Java</span>
         <span class="tag">Consola interactiva</span>
       </div>
@@ -168,7 +173,7 @@
       <div class="modal-actions">
         <a class="btn" id="modal-download" href="#" download>Descargar código fuente</a>
         <button class="btn secondary" id="btn-go-code">Ver código</button>
-        <a id="modal-run" class="btn primary run-link" href="#" target="_blank" rel="noopener">▶ Ejecutar en otra ventana</a>
+        <a id="modal-run" class="btn primary" href="#" target="_blank" rel="noopener">▶ Ejecutar</a>
       </div>
     </div>
 

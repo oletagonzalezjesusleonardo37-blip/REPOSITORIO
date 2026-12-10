@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Promedio de calificaciones</title>
+</head>
+<body>
+
+    <h2>Promedio de calificaciones</h2>
+
+    <script>
+        let n = parseInt(prompt("Cuantas calificaciones ingresaras?"));
+        let calificacion, suma = 0, promedio;
+
+        for (let i = 1; i <= n; i++) {
+            calificacion = parseFloat(prompt("Ingresa la calificacion " + i + ":"));
+            suma = suma + calificacion;
+        }
+
+        if (n > 0) {
+            promedio = suma / n;
+            alert("El promedio es: " + promedio);
+        } else {
+            alert("La cantidad debe ser mayor que cero.");
+        }
+    </script>
+
+</body>
+</html>

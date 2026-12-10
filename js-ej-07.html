@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 7</title>
+</head>
+<body>
+
+<script>
+let galones = parseFloat(prompt("Ingrese los galones surtidos:"));
+let precio = parseFloat(prompt("Ingrese el precio por litro:"));
+
+let litros = galones * 3.78541;
+let total = litros * precio;
+
+alert("Litros surtidos: " + litros.toFixed(2) +
+      "\nTotal a cobrar: $" + total.toFixed(2));
+</script>
+
+</body>
+</html>

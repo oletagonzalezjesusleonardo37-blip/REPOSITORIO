@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tabla de multiplicar</title>
+</head>
+<body>
+
+    <h2>Tabla de multiplicar</h2>
+
+    <script>
+        let numero = parseInt(prompt("Ingresa un numero:"));
+        let tabla = "";
+
+        for (let i = 1; i <= 10; i++) {
+            tabla += numero + " x " + i + " = " + (numero * i) + "\n";
+        }
+
+        alert(tabla);
+    </script>
+
+</body>
+</html>

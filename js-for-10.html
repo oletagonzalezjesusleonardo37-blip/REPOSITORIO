@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Total de compra</title>
+</head>
+<body>
+
+    <h2>Total de compra</h2>
+
+    <script>
+        let n = parseInt(prompt("Cuantos productos compraste?"));
+        let cantidad, nombre;
+        let precio, importe, total = 0;
+
+        for (let i = 1; i <= n; i++) {
+            nombre = prompt("Nombre del producto " + i + ":");
+
+            precio = parseFloat(prompt("Precio del producto:"));
+
+            cantidad = parseInt(prompt("Cantidad:"));
+
+            importe = precio * cantidad;
+            total = total + importe;
+
+            alert("Producto: " + nombre +
+                  "\nImporte: $" + importe);
+        }
+
+        alert("Total de la compra: $" + total);
+    </script>
+
+</body>
+</html>

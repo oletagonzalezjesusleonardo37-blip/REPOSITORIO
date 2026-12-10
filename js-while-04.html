@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 4</title>
+</head>
+<body>
+<script>
+    let contraseñaCorrecta = "1234";
+    let contraseña;
+    let intentos = 0;
+
+    while (intentos < 3) {
+        contraseña = prompt("Ingresa la contraseña:");
+        intentos++;
+
+        if (contraseña === contraseñaCorrecta) {
+            alert("Acceso permitido");
+            break;
+        }
+
+        if (intentos === 3) {
+            alert("Acceso denegado");
+        } else {
+            alert("Contraseña incorrecta");
+        }
+    }
+</script>
+</body>
+</html>

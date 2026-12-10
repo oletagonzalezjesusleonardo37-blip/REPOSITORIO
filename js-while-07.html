@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 7</title>
+</head>
+<body>
+<script>
+    let secreto = 7;
+    let intento = 0;
+
+    while (intento !== secreto) {
+        intento = parseInt(prompt("Adivina el número secreto:"));
+
+        if (intento !== secreto) {
+            alert("Intenta de nuevo");
+        }
+    }
+
+    alert("¡Correcto! Adivinaste el número.");
+</script>
+</body>
+</html>

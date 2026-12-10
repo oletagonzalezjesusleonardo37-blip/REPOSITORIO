@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 21</title>
+</head>
+<body>
+
+<script>
+
+let segundos = parseInt(prompt("Ingrese la cantidad de segundos:"));
+let segundosIngresados = segundos;
+
+let horas = parseInt(segundos / 3600);
+segundos = segundos % 3600;
+
+let minutos = parseInt(segundos / 60);
+let segundosRestantes = segundos % 60;
+
+alert("Segundos ingresados: " + segundosIngresados +
+      "\nHoras: " + horas +
+      "\nMinutos: " + minutos +
+      "\nSegundos: " + segundosRestantes);
+
+</script>
+
+</body>
+</html>

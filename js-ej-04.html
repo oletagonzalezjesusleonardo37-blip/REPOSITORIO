@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 4</title>
+</head>
+<body>
+
+<script>
+    let nombre = prompt("Nombre del cliente:");
+    let articulo = prompt("Dame el nombre del articulo:");
+    let costo = parseFloat(prompt("Dame el costo del articulo:"));
+    let dinero = parseFloat(prompt("¿El cliente pago con?"));
+
+    let cambio = dinero - costo;
+
+    alert("El cliente pagó con: $" + dinero + 
+    "\nDebes dar de cambio: $" + cambio + 
+    "\nEl artículo comprado es: " + articulo + 
+    "\nEl nombre del cliente es: " + nombre);
+</script>
+
+</body>
+</html>

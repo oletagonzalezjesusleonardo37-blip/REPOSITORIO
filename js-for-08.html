@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Estatura promedio</title>
+</head>
+<body>
+
+    <h2>Estatura promedio</h2>
+
+    <script>
+        let n = parseInt(prompt("Cuantas personas hay en el grupo?"));
+        let estatura, suma = 0, promedio;
+
+        for (let i = 1; i <= n; i++) {
+            estatura = parseFloat(prompt("Ingresa la estatura de la persona " + i + " en metros:"));
+            suma = suma + estatura;
+        }
+
+        if (n > 0) {
+            promedio = suma / n;
+            alert("La estatura promedio es: " + promedio + " metros");
+        } else {
+            alert("Debe haber al menos una persona.");
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Promedio de positivos</title>
+</head>
+<body>
+
+    <h2>Promedio de números positivos</h2>
+
+    <script>
+        let n = parseInt(prompt("Cuantos numeros ingresaras?"));
+        let positivos = 0;
+        let suma = 0;
+        let promedio;
+        let numero;
+
+        for (let i = 1; i <= n; i++) {
+            numero = parseFloat(prompt("Ingresa el numero " + i + ":"));
+
+            if (numero > 0) {
+                suma = suma + numero;
+                positivos++;
+            }
+        }
+
+        if (positivos > 0) {
+            promedio = suma / positivos;
+            alert("El promedio es: " + promedio);
+        } else {
+            alert("No se ingresaron numeros positivos.");
+        }
+    </script>
+
+</body>
+</html>

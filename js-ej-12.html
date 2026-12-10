@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 12</title>
+</head>
+<body>
+
+<script>
+
+let cantidad = parseInt(prompt("Ingrese la cantidad del cheque:"));
+let original = cantidad;
+
+let billetes20 = Math.floor(cantidad / 20);
+cantidad = cantidad % 20;
+
+let billetes10 = Math.floor(cantidad / 10);
+cantidad = cantidad % 10;
+
+let billetes5 = Math.floor(cantidad / 5);
+cantidad = cantidad % 5;
+
+let billetes1 = cantidad;
+
+alert("Cantidad del cheque: " + original +
+      "\nBilletes de 20: " + billetes20 +
+      "\nBilletes de 10: " + billetes10 +
+      "\nBilletes de 5: " + billetes5 +
+      "\nBilletes de 1: " + billetes1);
+
+</script>
+
+</body>
+</html>

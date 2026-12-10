@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Colores de focos</title>
+</head>
+<body>
+
+    <h2>Contador de focos</h2>
+
+    <script>
+        let verdes = 0, blancos = 0, rojos = 0;
+        let color;
+        let n = parseInt(prompt("Cuantos focos hay en el lote?"));
+
+        for (let i = 1; i <= n; i++) {
+            color = prompt("Ingresa el color del foco " + i + ":").toLowerCase();
+
+            if (color == "verde") {
+                verdes++;
+            } else if (color == "blanco") {
+                blancos++;
+            } else if (color == "rojo") {
+                rojos++;
+            } else {
+                alert("Color no valido.");
+                i--;
+            }
+        }
+
+        alert("Focos verdes: " + verdes +
+              "\nFocos blancos: " + blancos +
+              "\nFocos rojos: " + rojos);
+    </script>
+
+</body>
+</html>

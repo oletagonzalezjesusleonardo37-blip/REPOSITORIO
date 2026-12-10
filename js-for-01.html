@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Suma de pares</title>
+</head>
+<body>
+
+    <h2>Suma de números pares</h2>
+
+    <script>
+        let n, suma = 0;
+
+        n = parseInt(prompt("Ingresa el valor de n:"));
+
+        for (let i = 1; i <= n; i++) {
+            if (i % 2 === 0) {
+                suma = suma + i;
+            }
+        }
+
+        alert("La suma de los pares es: " + suma);
+    </script>
+
+</body>
+</html>

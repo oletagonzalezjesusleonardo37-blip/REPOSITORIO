@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 10</title>
+</head>
+<body>
+
+<script>
+
+let l1 = parseFloat(prompt("Ingrese el lado 1:"));
+let l2 = parseFloat(prompt("Ingrese el lado 2:"));
+let l3 = parseFloat(prompt("Ingrese el lado 3:"));
+
+let s = (l1 + l2 + l3) / 2;
+
+let area = Math.sqrt(s * (s - l1) * (s - l2) * (s - l3));
+
+alert("El area del triangulo es: " + area);
+
+</script>
+
+</body>
+</html>

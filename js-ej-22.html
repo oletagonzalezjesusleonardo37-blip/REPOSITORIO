@@ -1,0 +1,34 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 22</title>
+</head>
+<body>
+
+<script>
+
+let milimetros = parseInt(prompt("Ingrese la cantidad de milimetros:"));
+let milimetrosIngresados = milimetros;
+
+let metros = parseInt(milimetros / 1000);
+milimetros = milimetros % 1000;
+
+let decimetros = parseInt(milimetros / 100);
+milimetros = milimetros % 100;
+
+let centimetros = parseInt(milimetros / 10);
+milimetros = milimetros % 10;
+
+alert("Milimetros ingresados: " + milimetrosIngresados +
+      "\nMetros: " + metros +
+      "\nDecimetros: " + decimetros +
+      "\nCentimetros: " + centimetros +
+      "\nMilimetros: " + milimetros);
+
+</script>
+
+</body>
+</html>
+```

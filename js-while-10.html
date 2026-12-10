@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 10</title>
+</head>
+<body>
+<script>
+    let saldo = 1000;
+    let cantidad;
+    let opcion = 0;
+
+    while (opcion !== 4) {
+        opcion = parseInt(prompt(
+            "--- CAJERO AUTOMÁTICO ---\n" +
+            "1. Consultar saldo\n" +
+            "2. Depositar dinero\n" +
+            "3. Retirar dinero\n" +
+            "4. Salir\n" +
+            "Selecciona una opción:"
+        ));
+
+        switch (opcion) {
+            case 1:
+                alert("Saldo actual: $" + saldo);
+                break;
+
+            case 2:
+                cantidad = parseFloat(prompt("Cantidad a depositar:"));
+
+                if (cantidad > 0) {
+                    saldo += cantidad;
+                    alert("Depósito realizado");
+                } else {
+                    alert("El depósito debe ser positivo");
+                }
+                break;
+
+            case 3:
+                cantidad = parseFloat(prompt("Cantidad a retirar:"));
+
+                if (cantidad <= 0) {
+                    alert("La cantidad debe ser positiva");
+                } else if (cantidad > saldo) {
+                    alert("Saldo insuficiente");
+                } else {
+                    saldo -= cantidad;
+                    alert("Retiro realizado");
+                }
+                break;
+
+            case 4:
+                alert("Gracias por utilizar el cajero");
+                break;
+
+            default:
+                alert("Opción no válida");
+        }
+    }
+</script>
+</body>
+</html>
