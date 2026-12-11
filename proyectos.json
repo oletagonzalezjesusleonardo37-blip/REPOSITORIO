@@ -813,7 +813,7 @@
    "id": "java-basicos-35"
   },
   {
-   "title": "Tarifa telefónica CHISMEFON",
+   "title": "Tarifa de llamadas telefónicas",
    "description": "Calcula el costo de una llamada según minutos, día y turno.",
    "category": "basicos",
    "file": "evidencias/java/estructurasdedatos/programa5.java",
@@ -831,8 +831,8 @@
    "id": "java-basicos-37"
   },
   {
-   "title": "Chalupaprogram",
-   "description": "Pide: cuantas horas trabajaste carnal · cuantos dias viniste?",
+   "title": "Sueldo por horas, faltas y asistencias",
+   "description": "Calcula el sueldo a partir de las horas trabajadas, los días, las faltas y las asistencias.",
    "category": "basicos",
    "file": "evidencias/java/estructurasdedatos/chalupaprogram.java",
    "language": "Java",
@@ -840,8 +840,8 @@
    "id": "java-basicos-38"
   },
   {
-   "title": "Programaexamen",
-   "description": "Pide: dame el precio del platillo · dime la cantidad",
+   "title": "Cuenta de platillo y bebida",
+   "description": "Calcula el subtotal con el precio y la cantidad de un platillo y de una bebida.",
    "category": "basicos",
    "file": "evidencias/java/estructurasdedatos/programaexamen.java",
    "language": "Java",
@@ -849,8 +849,8 @@
    "id": "java-basicos-39"
   },
   {
-   "title": "Programaexamenoficial",
-   "description": "Pide: dame el precio de las manzanas · dame la cantidad de las manzanas",
+   "title": "Total de compra de frutas",
+   "description": "Calcula el total de una compra de manzanas y naranjas con precio y cantidad.",
    "category": "basicos",
    "file": "evidencias/java/estructurasdedatos/programaexamenoficial.java",
    "language": "Java",
@@ -858,8 +858,8 @@
    "id": "java-basicos-40"
   },
   {
-   "title": "Programamota",
-   "description": "Pide: cuantos KM recorriste vieja? · cuanta ltrs de gasolina te chingaste",
+   "title": "Gasto de gasolina por viajes",
+   "description": "Calcula el gasto de gasolina con kilómetros, litros, precio y número de viajes.",
    "category": "basicos",
    "file": "evidencias/java/estructurasdedatos/programamota.java",
    "language": "Java",
@@ -867,8 +867,8 @@
    "id": "java-basicos-41"
   },
   {
-   "title": "Programasanchatgpt",
-   "description": "Pide: dame el precio de un producto · dame la cantidad de producto",
+   "title": "Total de productos y servicios",
+   "description": "Calcula el total a pagar por productos y por servicios realizados.",
    "category": "basicos",
    "file": "evidencias/java/estructurasdedatos/programasanchatgpt.java",
    "language": "Java",
@@ -876,8 +876,8 @@
    "id": "java-basicos-42"
   },
   {
-   "title": "Programanuevo",
-   "description": "Pide: Ingrese su edad · edad no permitida",
+   "title": "Clasificación por edad",
+   "description": "Valida la edad, la clasifica por etapa de vida y pide un color para dar acceso.",
    "category": "selectividad",
    "file": "evidencias/java/programas/programanuevo.java",
    "language": "Java",
@@ -1056,8 +1056,8 @@
    "id": "java-selectividad-20"
   },
   {
-   "title": "Programa preexamen",
-   "description": "Programa de práctica en Java.",
+   "title": "Tabla del 4",
+   "description": "Imprime la tabla de multiplicar del 4 con un ciclo for.",
    "category": "for",
    "file": "evidencias/java/estructurasdedatos/programa_preexamen.java",
    "language": "Java",
@@ -1155,8 +1155,8 @@
    "id": "java-for-11"
   },
   {
-   "title": "Ejemplopizarron",
-   "description": "Pide: ingrese el numero en el que va a iniciar la tabla · ingrese el numero en el que termina esa tabla we",
+   "title": "Tablas de multiplicar en un rango",
+   "description": "Imprime las tablas de multiplicar desde un número inicial hasta uno final con ciclos for anidados.",
    "category": "for",
    "file": "evidencias/java/segundoparcial-estructuras/ejemplopizarron.java",
    "language": "Java",
@@ -1173,8 +1173,8 @@
    "id": "java-for-13"
   },
   {
-   "title": "Jejeje",
-   "description": "Pide: dime la cantidad de lineas · 1_2_3_4_5",
+   "title": "Patrón de líneas con ciclos anidados",
+   "description": "Imprime una cantidad de líneas indicada por el usuario usando ciclos for anidados.",
    "category": "for",
    "file": "evidencias/java/segundoparcial-estructuras/jejeje.java",
    "language": "Java",
@@ -1182,8 +1182,8 @@
    "id": "java-for-14"
   },
   {
-   "title": "Programaejercicio",
-   "description": "Pide: ingrese el numero en el que va a iniciar la tabla · ingrese el numero en el que termina esa tabla we",
+   "title": "Tablas de multiplicar en un rango (versión 2)",
+   "description": "Variante del ejercicio de tablas de multiplicar en un rango con ciclos for anidados.",
    "category": "for",
    "file": "evidencias/java/segundoparcial-estructuras/programaejercicio.java",
    "language": "Java",
@@ -1191,8 +1191,8 @@
    "id": "java-for-15"
   },
   {
-   "title": "Programajorge 2",
-   "description": "Pide: Cuantos focos son del lote? · Ingresa el color del foco",
+   "title": "Conteo de focos por color",
+   "description": "Cuenta cuántos focos de un lote son verdes, blancos o rojos y valida el color.",
    "category": "for",
    "file": "evidencias/java/segundoparcial-estructuras/programajorge2.java",
    "language": "Java",
@@ -1200,8 +1200,8 @@
    "id": "java-for-16"
   },
   {
-   "title": "Programaprofejorge",
-   "description": "Pide: cuantos numeros vas a ingresar carnal? · ingresa el numero",
+   "title": "Conteo de ceros, negativos y positivos",
+   "description": "Lee una cantidad de números y cuenta cuántos son cero, menores y mayores que 0.",
    "category": "for",
    "file": "evidencias/java/segundoparcial-estructuras/programaprofejorge.java",
    "language": "Java",
@@ -1209,7 +1209,7 @@
    "id": "java-for-17"
   },
   {
-   "title": "Programa repaso",
+   "title": "Tabla del 5",
    "description": "Imprime la tabla de multiplicar del 5 con un ciclo for.",
    "category": "for",
    "file": "evidencias/java/segundoparcial-estructuras/programarepaso.java",
@@ -1218,8 +1218,8 @@
    "id": "java-for-18"
   },
   {
-   "title": "Ejemplowhile 2",
-   "description": "Pide: Ingrese un color · El color es amarillo",
+   "title": "Contador del color amarillo",
+   "description": "Pide colores con un while y cuenta cuántas veces se ingresó amarillo.",
    "category": "while",
    "file": "evidencias/java/segundoparcial-estructuras/ejemplowhile2.java",
    "language": "Java",
@@ -1227,8 +1227,8 @@
    "id": "java-while-1"
   },
   {
-   "title": "Whilejemplo",
-   "description": "Pide: Ingresa un numero",
+   "title": "Tabla de multiplicar con while",
+   "description": "Imprime la tabla de multiplicar de un número del 1 al 10 con un ciclo while.",
    "category": "while",
    "file": "evidencias/java/segundoparcial-estructuras/whilejemplo.java",
    "language": "Java",
@@ -1236,8 +1236,8 @@
    "id": "java-while-2"
   },
   {
-   "title": "Whilejemplo 2",
-   "description": "Pide: Ingresa el numero a multiplicar · ingresa el numero de la tabla de inicio",
+   "title": "Tabla de multiplicar con rango (while)",
+   "description": "Imprime la tabla de un número entre un inicio y un final indicados, con un ciclo while.",
    "category": "while",
    "file": "evidencias/java/segundoparcial-estructuras/whilejemplo2.java",
    "language": "Java",
@@ -1542,8 +1542,8 @@
    "id": "java-arreglos-13"
   },
   {
-   "title": "Programahorita",
-   "description": "Programa de práctica en Java.",
+   "title": "20 números pares en un arreglo",
+   "description": "Llena un arreglo con 20 números pares y los imprime.",
    "category": "arreglos",
    "file": "evidencias/java/programasarreglos/programahorita.java",
    "language": "Java",
@@ -1551,8 +1551,8 @@
    "id": "java-arreglos-14"
   },
   {
-   "title": "Programaimp",
-   "description": "Programa de práctica en Java.",
+   "title": "50 números impares en un arreglo",
+   "description": "Llena un arreglo con los primeros 50 números impares y los imprime.",
    "category": "arreglos",
    "file": "evidencias/java/programasarreglos/programaimp.java",
    "language": "Java",
@@ -1569,8 +1569,8 @@
    "id": "java-arreglos-16"
   },
   {
-   "title": "Programaya",
-   "description": "Pide: Ingrese el número de alumnos de la clase · --- Captura de notas ---",
+   "title": "Notas por encima de la media",
+   "description": "Captura las notas de un grupo, calcula la media y muestra los alumnos que la superan.",
    "category": "arreglos",
    "file": "evidencias/java/programasarreglos/programaya.java",
    "language": "Java",
